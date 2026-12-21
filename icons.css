@@ -1,0 +1,72 @@
+/* IconaMoon Bold UI: unchanged SVG source files, styled through the UI kit. */
+.icon {
+  display: inline-block;
+  flex: none;
+  width: var(--icon-size, var(--icon-md));
+  height: var(--icon-size, var(--icon-md));
+  background-color: currentColor;
+  -webkit-mask: var(--icon-image) center / contain no-repeat;
+  mask: var(--icon-image) center / contain no-repeat;
+  vertical-align: middle;
+}
+.icon-sm { --icon-size: var(--icon-sm); }
+.icon-md { --icon-size: var(--icon-md); }
+.icon-lg { --icon-size: var(--icon-lg); }
+.icon-ticket { --icon-image: url('assets/icons/ticket.svg'); }
+.icon-type { --icon-image: url('assets/icons/type.svg'); }
+.icon-trend-up { --icon-image: url('assets/icons/trend-up.svg'); }
+.icon-certificate-badge { --icon-image: url('assets/icons/certificate-badge.svg'); }
+.icon-swap { --icon-image: url('assets/icons/swap.svg'); }
+.icon-check { --icon-image: url('assets/icons/check.svg'); }
+.icon-close { --icon-image: url('assets/icons/close.svg'); }
+.icon-arrow-left { --icon-image: url('assets/icons/arrow-left-1.svg'); }
+.icon-arrow-right { --icon-image: url('assets/icons/arrow-left-1.svg'); transform: rotate(180deg); }
+.icon-arrow-top-right { --icon-image: url('assets/icons/arrow-top-right-1.svg'); }
+.icon-chevron-down { --icon-image: url('assets/icons/arrow-down-2.svg'); }
+.icon-plus { --icon-image: url('assets/icons/sign-plus.svg'); }
+.icon-minus { --icon-image: url('assets/icons/sign-minus.svg'); }
+.icon-restart { --icon-image: url('assets/icons/restart.svg'); }
+
+.language-picker .chevron {
+  --icon-size: var(--icon-sm);
+  position: absolute;
+  inset-inline-end: var(--picker-inset);
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.hero-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+.hero-meta .icon { color: var(--accent-ink); }
+.demo-translation-button .demo-toggle-icon {
+  margin-inline-start: auto;
+  --icon-image: url('assets/icons/sign-plus.svg');
+}
+.demo-translation-button[aria-expanded="true"] .demo-toggle-icon {
+  --icon-image: url('assets/icons/sign-minus.svg');
+}
+.feature-icon .icon { --icon-size: var(--icon-md); }
+.audience-icon .icon { --icon-size: var(--icon-md); }
+.result-actions .button { gap: var(--space-2); }
+.icon-credit { font-size: var(--text-xs); color: var(--muted); line-height: 1.5; }
+.icon-credit a:hover { text-decoration: underline; }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+[dir="rtl"] .icon-arrow-left { transform: rotate(180deg); }
+[dir="rtl"] .icon-arrow-right { transform: none; }
+[dir="rtl"] .icon-arrow-top-right { transform: scaleX(-1); }
+@media (max-width: 700px) {
+  .feature-icon .icon { --icon-size: var(--icon-sm); }
+}

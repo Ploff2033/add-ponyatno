@@ -1,0 +1,49 @@
+{
+  "defaultLocale": "ru",
+  "sourceLocale": "ru",
+  "demoLocale": "uz",
+  "locales": [
+    {
+      "code": "ru",
+      "nativeName": "Русский",
+      "flag": "🇷🇺",
+      "dir": "ltr"
+    },
+    {
+      "code": "uz",
+      "nativeName": "O‘zbekcha",
+      "flag": "🇺🇿",
+      "dir": "ltr"
+    },
+    {
+      "code": "tg",
+      "nativeName": "Тоҷикӣ",
+      "flag": "🇹🇯",
+      "dir": "ltr"
+    },
+    {
+      "code": "ky",
+      "nativeName": "Кыргызча",
+      "flag": "🇰🇬",
+      "dir": "ltr"
+    },
+    {
+      "code": "kk",
+      "nativeName": "Қазақша",
+      "flag": "🇰🇿",
+      "dir": "ltr"
+    },
+    {
+      "code": "tr",
+      "nativeName": "Türkçe",
+      "flag": "🇹🇷",
+      "dir": "ltr"
+    },
+    {
+      "code": "en",
+      "nativeName": "English",
+      "flag": "🇬🇧",
+      "dir": "ltr"
+    }
+  ]
+}

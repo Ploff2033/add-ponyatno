@@ -1,0 +1,290 @@
+{
+  "messages": {
+    "navHow": "How it works",
+    "navAudience": "Who it’s for",
+    "eyebrow": "Free driving theory practice",
+    "heroTitle": "Driving theory test in Russia",
+    "heroAccent": "for foreign nationals",
+    "heroDescription": "Prepare for the theory test in Russian. If a question is unclear, open the translation in your language and understand the rules.",
+    "start": "Try a practice test",
+    "continue": "Continue the test",
+    "free": "Free",
+    "noSignup": "No registration",
+    "oneTicket": "1 practice test",
+    "ticketLabel": "Practice test",
+    "questions": "questions",
+    "ticketText": "Practice traffic rules with explanations.",
+    "translateFeature": "Translation on demand",
+    "example": "Sample question",
+    "showTranslation": "Show translation",
+    "hideTranslation": "Hide translation",
+    "chooseLanguage": "Choose translation language",
+    "translateText": "The Russian original is always visible.",
+    "progressFeature": "Track your progress",
+    "correctAnswers": "Correct answers",
+    "independent": "Correct without translation",
+    "exampleResult": "Sample result",
+    "howTitle": "How to prepare for the driving theory test",
+    "howDescription": "Study the wording at your own pace and gradually answer more questions independently.",
+    "step1Title": "Choose your language",
+    "step1Text": "The interface and translations will be in a language you understand.",
+    "step2Title": "Answer in Russian",
+    "step2Text": "Open translations of questions and answers only when needed.",
+    "step3Title": "Review your result",
+    "step3Text": "See mistakes, explanations and correct answers without translation.",
+    "audienceTitle": "Getting or exchanging a driving licence",
+    "audienceDescription": "Theory practice for anyone who finds Russian exam questions difficult to understand.",
+    "firstTitle": "Getting your first licence",
+    "firstText": "Learn Russian road rules and terminology.",
+    "exchangeTitle": "Exchanging a foreign licence",
+    "exchangeText": "Refresh your knowledge if a theory test is required.",
+    "bottomTitle": "Try a driving theory practice test",
+    "bottomText": "20 practice questions. At your own pace, in your browser.",
+    "footer": "Learning prototype. Practice results are not official exam results.",
+    "home": "Home",
+    "ticket": "Practice test",
+    "question": "Question",
+    "correct": "Correct!",
+    "wrong": "Incorrect",
+    "explanation": "Explanation",
+    "next": "Next question",
+    "finish": "View result",
+    "result": "Your result",
+    "resultText": "You have completed the practice test.",
+    "usedTranslation": "Questions translated before answering",
+    "review": "Review mistakes",
+    "repeat": "Repeat the test",
+    "nextTicket": "Try the next test",
+    "noMistakes": "No mistakes. Great work!",
+    "yourAnswer": "Your answer",
+    "rightAnswer": "Correct answer",
+    "nextNotice": "More practice tests",
+    "nextNoticeText": "The first practice test is available. More are being prepared. Notifications are not connected in this prototype.",
+    "segment": "How are you getting a driving licence in Russia?",
+    "first": "Getting my first licence",
+    "exchange": "Exchanging a foreign licence",
+    "segmentSkip": "Skip and start the test",
+    "select": "Choose an option",
+    "selectHint": "Choose your language at the top of the screen.",
+    "language": "Interface language",
+    "pageTitle": "Russian driving theory practice for foreigners | PDD Ponyatno",
+    "pageDescription": "Free Russian driving theory practice for foreigners. Answer 20 practice questions in Russian with translations and explanations to prepare for a first licence or licence exchange.",
+    "navigation": "Navigation",
+    "trafficLight": "Traffic light",
+    "roadSign": "Road sign",
+    "localeLoadError": "Could not load the language. Please try again.",
+    "questionProgress": "Question {current} / {total}",
+    "score": "{value}/{total}",
+    "ticketNumber": "Practice test {number}",
+    "prototypeNote": "Practice ticket from the V2026.Q3.0 dataset. Verification against the official source is pending.",
+    "feedbackReport": "Problem with the translation?",
+    "feedbackPart": "Where is the problem?",
+    "feedbackWhole": "Entire translation",
+    "feedbackAnswer": "Answer option {number}",
+    "feedbackReason": "What is wrong?",
+    "feedbackInaccurate": "Inaccurate translation",
+    "feedbackUnclear": "Unclear wording",
+    "feedbackTerm": "Incorrect terminology",
+    "feedbackTypo": "Typo or grammar",
+    "feedbackOther": "Other problem",
+    "feedbackComment": "What should be corrected? (optional)",
+    "feedbackSend": "Send feedback",
+    "feedbackSending": "Sending feedback…",
+    "feedbackSent": "Thank you! We will review the translation.",
+    "feedbackPending": "Could not send feedback. You can try again.",
+    "feedbackRetry": "Try sending again",
+    "close": "Close",
+    "ticketIllustration": "Illustration for the exam question",
+    "contactTelegram": "Message me on Telegram",
+    "russianOriginal": "Russian original"
+  },
+  "questions": {
+    "abm-01-01": {
+      "question": "In which case does a driver make a forced stop?",
+      "answers": {
+        "a": "Stopping immediately before a pedestrian crossing to give way to a pedestrian",
+        "b": "Stopping on the carriageway because of a technical fault in the vehicle",
+        "c": "In both listed cases"
+      },
+      "explanation": "A forced stop is stopping because of a technical fault, danger posed by the load, the condition of the driver or passenger, or an obstruction on the road (rule 1.2)."
+    },
+    "abm-01-02": {
+      "question": "Are you allowed to turn onto the unpaved road?",
+      "answers": {
+        "a": "Yes",
+        "b": "Only if the vehicle has a technical fault",
+        "c": "No"
+      },
+      "explanation": "The dangerous bend sign 1.11.2 and bend direction signs 1.34.2 warn of a sharp bend with limited visibility. They do not prohibit turning right onto the unpaved road."
+    },
+    "abm-01-03": {
+      "question": "May you stop at the indicated place to pick up a passenger?",
+      "answers": {
+        "a": "Yes",
+        "b": "Only if you are driving a taxi",
+        "c": "No"
+      },
+      "explanation": "Sign 3.28 prohibits parking but permits a short stop, so you may stop at the indicated place."
+    },
+    "abm-01-04": {
+      "question": "Which of these signs prohibit moped riders from continuing?",
+      "answers": {
+        "a": "А only",
+        "b": "Б only",
+        "c": "В and Г",
+        "d": "All of them"
+      },
+      "explanation": "All the listed signs prohibit mopeds: А — cycle path (4.4.1); Б — public transport lane (5.14.1); В — shared pedestrian and cycle path (4.5.2); Г — segregated pedestrian and cycle path (4.5.4). Only sign 5.14.2, bicycle lane, permits mopeds, and it is not shown (rule 24.7)."
+    },
+    "abm-01-05": {
+      "question": "You intend to turn left. Where should you stop to give way to the passenger car?",
+      "answers": {
+        "a": "Before the sign",
+        "b": "At the road marking before the junction",
+        "c": "At the junction before the dashed line",
+        "d": "Anywhere at the driver's discretion"
+      },
+      "explanation": "Sign 2.4 requires you to give way to traffic on the intersecting road. Triangular marking 1.13 indicates where to stop if necessary. You must give way to the car when turning left."
+    },
+    "abm-01-06": {
+      "question": "What does a flashing green traffic signal mean?",
+      "answers": {
+        "a": "It warns of a traffic light malfunction",
+        "b": "It permits movement and warns that a prohibiting signal will soon appear",
+        "c": "It prohibits further movement"
+      },
+      "explanation": "A flashing green signal usually lasts 3–4 seconds. Depending on the situation, this allows the driver to decide in advance whether to continue at the same speed, slightly increase speed, or begin slowing down until stopping (rule 6.2)."
+    },
+    "abm-01-07": {
+      "question": "When must a driver signal with direction indicators (or by hand)?",
+      "answers": {
+        "a": "Before starting or changing lanes",
+        "b": "Before turning or making a U-turn",
+        "c": "Before stopping",
+        "d": "In all the listed cases"
+      },
+      "explanation": "Signal before moving off, changing lanes, turning, making a U-turn or stopping. If direction indicators are absent or faulty, signal by hand. The manoeuvre must not endanger or obstruct others (rule 8.1)."
+    },
+    "abm-01-08": {
+      "question": "How should you proceed when turning right?",
+      "answers": {
+        "a": "Move into the right lane, then turn",
+        "b": "Continue in the second lane to the junction, then turn",
+        "c": "Both options are permitted"
+      },
+      "explanation": "The markings permit a right turn from both lanes. Keep to the lane you selected throughout the turn (marking 1.18, rule 8.5)."
+    },
+    "abm-01-09": {
+      "question": "Along which trajectory may you make a U-turn?",
+      "answers": {
+        "a": "А only",
+        "b": "Б only",
+        "c": "Either shown trajectory"
+      },
+      "explanation": "Exit the junction on your own side of the road, in accordance with right-hand traffic. Trajectory Б takes you into oncoming traffic on the intersecting road and risks a head-on collision with a vehicle approaching from the left. Use trajectory А (rule 8.6)."
+    },
+    "abm-01-10": {
+      "question": "At what speed may you continue in the left lane outside a built-up area in a passenger car?",
+      "answers": {
+        "a": "No more than 50 km/h",
+        "b": "At least 50 and no more than 70 km/h",
+        "c": "At least 50 and no more than 90 km/h"
+      },
+      "explanation": "Sign 4.6 with supplementary plate 8.14 requires a minimum speed of 50 km/h in the left lane. The maximum permitted for passenger cars outside built-up areas is 90 km/h here (rule 10.3)."
+    },
+    "abm-01-11": {
+      "question": "May the driver of the passenger car pass the trucks outside a built-up area along this trajectory?",
+      "answers": {
+        "a": "Yes",
+        "b": "Only if the trucks are travelling below 30 km/h",
+        "c": "No"
+      },
+      "explanation": "Overtaking by entering oncoming traffic is prohibited on two-way roads with four or more lanes. Passing vehicles without entering oncoming traffic is permitted, including along the shown trajectory, subject to manoeuvring rules (rule 9.2)."
+    },
+    "abm-01-12": {
+      "question": "When may a driver park at the indicated place?",
+      "answers": {
+        "a": "Only if the distance to the solid marking is at least 3 m",
+        "b": "Only if the distance to the edge of the intersecting carriageway is at least 5 m",
+        "c": "If both listed conditions are satisfied"
+      },
+      "explanation": "Both minimum distances must be met. Stopping and parking beyond a pedestrian crossing is also permitted here (rule 12.4)."
+    },
+    "abm-01-13": {
+      "question": "When turning right, whom must you give way to?",
+      "answers": {
+        "a": "The cyclist only",
+        "b": "Pedestrians only",
+        "c": "Pedestrians and the cyclist",
+        "d": "Nobody"
+      },
+      "explanation": "When turning right or left, give way to pedestrians crossing the road you are entering, personal mobility device users and cyclists, regardless of whether the junction is controlled (rule 13.1)."
+    },
+    "abm-01-14": {
+      "question": "You intend to go straight through the junction. Whom must you give way to?",
+      "answers": {
+        "a": "Both trams",
+        "b": "Tram А only",
+        "c": "Tram Б only",
+        "d": "Nobody"
+      },
+      "explanation": "At an equal-priority junction, trams have priority over non-rail vehicles and apply the right-hand rule between themselves. Tram Б goes first, then А, then you (rule 13.11)."
+    },
+    "abm-01-15": {
+      "question": "Whom must you give way to when turning left?",
+      "answers": {
+        "a": "The bus only",
+        "b": "The passenger car only",
+        "c": "Nobody"
+      },
+      "explanation": "The priority road changes direction. Vehicles on it apply the right-hand rule between themselves; the car on the secondary road gives way. You go first, then the bus, then the car (rules 13.9–13.11)."
+    },
+    "abm-01-16": {
+      "question": "What is the maximum speed at which you may continue beyond the sign?",
+      "answers": {
+        "a": "60 km/h",
+        "b": "50 km/h",
+        "c": "30 km/h",
+        "d": "20 km/h"
+      },
+      "explanation": "The sign marks a residential zone where the maximum speed is 20 km/h (sign 5.21, rule 10.2)."
+    },
+    "abm-01-17": {
+      "question": "To carry passengers on a motorcycle, what driving licence must a driver hold?",
+      "answers": {
+        "a": "Category A or subcategory A1",
+        "b": "Any category or subcategory for at least 2 years",
+        "c": "Only category A or subcategory A1 for at least 2 years"
+      },
+      "explanation": "The driver must have held category A or subcategory A1 for at least two years to carry passengers on a motorcycle (rule 22.2(1))."
+    },
+    "abm-01-18": {
+      "question": "With which fault may the vehicle still be operated?",
+      "answers": {
+        "a": "Fuel tank locking devices do not work",
+        "b": "The driver's seat adjustment and locking mechanism do not work",
+        "c": "The windscreen ventilation device does not work",
+        "d": "The window regulator does not work"
+      },
+      "explanation": "All the listed faults except a faulty window regulator are included in the list of faults prohibiting vehicle operation (items 8.3 and 9.2)."
+    },
+    "abm-01-19": {
+      "question": "If the car's right wheels run onto an unreinforced wet shoulder, what is recommended?",
+      "answers": {
+        "a": "Brake and stop completely",
+        "b": "Brake and steer smoothly back onto the carriageway",
+        "c": "Steer smoothly back onto the carriageway without braking"
+      },
+      "explanation": "The uneven grip can cause the vehicle to rotate. Steer smoothly back to the carriageway without changing speed."
+    },
+    "abm-01-20": {
+      "question": "What is meant by a driver's reaction time?",
+      "answers": {
+        "a": "Time from detecting danger to the vehicle coming to a complete stop",
+        "b": "Time from detecting danger to beginning action to avoid it",
+        "c": "Time required to move the foot from the accelerator to the brake"
+      },
+      "explanation": "It is the interval from detecting danger to beginning action to avoid it. Reaction time varies with age and condition; reducing speed can compensate for a slower reaction."
+    }
+  }
+}

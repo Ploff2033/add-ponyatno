@@ -1,0 +1,290 @@
+{
+  "messages": {
+    "navHow": "Qanday ishlaydi",
+    "navAudience": "Kimlar uchun",
+    "eyebrow": "Yo‘l qoidalari bo‘yicha bepul trenajyor",
+    "heroTitle": "Rossiyada yo‘l harakati qoidalari imtihoni",
+    "heroAccent": "chet elliklar uchun",
+    "heroDescription": "Imtihonga rus tilida tayyorlaning. Savol tushunarsiz bo‘lsa, o‘z tilingizdagi tarjimani oching va qoidani tushunib oling.",
+    "start": "Sinov biletini yechish",
+    "continue": "Biletni davom ettirish",
+    "free": "Bepul",
+    "noSignup": "Ro‘yxatdan o‘tish shart emas",
+    "oneTicket": "1 ta mashq bileti",
+    "ticketLabel": "Sinov bileti",
+    "questions": "savol",
+    "ticketText": "Yo‘l qoidalari bo‘yicha izohli mashqlar.",
+    "translateFeature": "Kerak bo‘lganda tarjima",
+    "example": "Savol namunasi",
+    "showTranslation": "Tarjimani ko‘rsatish",
+    "hideTranslation": "Tarjimani yashirish",
+    "chooseLanguage": "Tarjima tilini tanlash",
+    "translateText": "Ruscha asl matn doim ko‘rinadi.",
+    "progressFeature": "Natijangizni kuzating",
+    "correctAnswers": "To‘g‘ri javoblar",
+    "independent": "Tarjimasiz to‘g‘ri",
+    "exampleResult": "Natija namunasi",
+    "howTitle": "Yo‘l harakati qoidalari imtihoniga qanday tayyorlanish kerak",
+    "howDescription": "Ibora va qoidalarni o‘z tezligingizda o‘rganing, asta-sekin mustaqil javob bering.",
+    "step1Title": "Tilingizni tanlang",
+    "step1Text": "Interfeys va tarjima sizga tushunarli tilda bo‘ladi.",
+    "step2Title": "Rus tilida yeching",
+    "step2Text": "Savol va javob tarjimasini faqat kerak bo‘lganda oching.",
+    "step3Title": "Natijani tahlil qiling",
+    "step3Text": "Xatolar, izohlar va tarjimasiz to‘g‘ri javoblarni ko‘ring.",
+    "audienceTitle": "Guvohnoma olish va almashtirish uchun",
+    "audienceDescription": "Ruscha imtihon savollarini tushunishda qiynaladiganlar uchun nazariy tayyorgarlik.",
+    "firstTitle": "Birinchi marta guvohnoma olyapsiz",
+    "firstText": "Rossiya yo‘l qoidalari va atamalarini o‘rganing.",
+    "exchangeTitle": "Chet el guvohnomasini almashtiryapsiz",
+    "exchangeText": "Nazariya imtihoni zarur bo‘lsa, bilimingizni yangilang.",
+    "bottomTitle": "Yo‘l harakati qoidalari bo‘yicha sinov biletini yechib ko‘ring",
+    "bottomText": "20 ta mashq savoli. Brauzeringizda, qulay tezlikda.",
+    "footer": "O‘quv prototipi. Mashq natijasi rasmiy imtihon natijasi emas.",
+    "home": "Bosh sahifa",
+    "ticket": "Mashq bileti",
+    "question": "Savol",
+    "correct": "To‘g‘ri!",
+    "wrong": "Xato",
+    "explanation": "Izoh",
+    "next": "Keyingi savol",
+    "finish": "Natijani ko‘rish",
+    "result": "Natijangiz",
+    "resultText": "Mashq biletini yakunladingiz.",
+    "usedTranslation": "Javobdan oldin tarjima ochilgan savollar",
+    "review": "Xatolarni ko‘rish",
+    "repeat": "Biletni qayta yechish",
+    "nextTicket": "Keyingi biletni yechish",
+    "noMistakes": "Xato yo‘q. Barakalla!",
+    "yourAnswer": "Javobingiz",
+    "rightAnswer": "To‘g‘ri javob",
+    "nextNotice": "Keyingi biletlar",
+    "nextNoticeText": "Hozir birinchi bilet mavjud. Qolganlari tayyorlanmoqda. Prototipda bildirishnomalar hali ulanmagan.",
+    "segment": "Rossiyada haydovchilik guvohnomasini qanday olmoqchisiz?",
+    "first": "Birinchi marta olyapman",
+    "exchange": "Chet el guvohnomasini almashtiryapman",
+    "segmentSkip": "O‘tkazib yuborish va biletni boshlash",
+    "select": "Variantni tanlang",
+    "selectHint": "Ekranning yuqori qismidan tilni tanlang.",
+    "language": "Interfeys tili",
+    "pageTitle": "Rossiyada chet elliklar uchun YHQ imtihoniga tayyorgarlik | PDD Ponyatno",
+    "pageDescription": "Rossiyada chet elliklar uchun bepul YHQ trenajyori. Guvohnoma olish yoki almashtirish uchun rus tilidagi 20 ta savol, tarjima va tushuntirishlar.",
+    "navigation": "Navigatsiya",
+    "trafficLight": "Svetofor",
+    "roadSign": "Yo‘l belgisi",
+    "localeLoadError": "Tilni yuklab bo‘lmadi. Qayta urinib ko‘ring.",
+    "questionProgress": "Savol {current} / {total}",
+    "score": "{value}/{total}",
+    "ticketNumber": "Mashq bileti {number}",
+    "prototypeNote": "V2026.Q3.0 maʼlumotlaridan olingan mashq bileti. Rasmiy manba bilan solishtirish hali yakunlanmagan.",
+    "feedbackReport": "Tarjimada muammo bormi?",
+    "feedbackPart": "Muammo qayerda?",
+    "feedbackWhole": "Butun tarjima",
+    "feedbackAnswer": "{number}-javob varianti",
+    "feedbackReason": "Nima noto‘g‘ri?",
+    "feedbackInaccurate": "Noto‘g‘ri tarjima",
+    "feedbackUnclear": "Tushunarsiz ibora",
+    "feedbackTerm": "Atamadagi xato",
+    "feedbackTypo": "Imlo yoki grammatika xatosi",
+    "feedbackOther": "Boshqa muammo",
+    "feedbackComment": "Nimani tuzatish kerak? (ixtiyoriy)",
+    "feedbackSend": "Fikr yuborish",
+    "feedbackSending": "Fikr yuborilmoqda…",
+    "feedbackSent": "Rahmat! Tarjimani tekshiramiz.",
+    "feedbackPending": "Fikr yuborilmadi. Qayta urinishingiz mumkin.",
+    "feedbackRetry": "Qayta yuborish",
+    "close": "Yopish",
+    "ticketIllustration": "Imtihon savoliga rasm",
+    "contactTelegram": "Telegram orqali yozing",
+    "russianOriginal": "Rus tilidagi asl matn"
+  },
+  "questions": {
+    "abm-01-01": {
+      "question": "Haydovchi qaysi holatda majburiy to‘xtagan hisoblanadi?",
+      "answers": {
+        "a": "Piyodaga yo‘l berish uchun piyodalar o‘tish joyi oldida to‘xtaganda",
+        "b": "Transport vositasi texnik nosozligi sabab qatnov qismida to‘xtaganda",
+        "c": "Har ikkala holatda"
+      },
+      "explanation": "Majburiy to‘xtash texnik nosozlik, yuk tufayli xavf, haydovchi yoki yo‘lovchining holati yoxud yo‘ldagi to‘siq sabab harakatni to‘xtatishdir (YHQ 1.2)."
+    },
+    "abm-01-02": {
+      "question": "Tuproq qoplamali yo‘lga burilishingizga ruxsat bormi?",
+      "answers": {
+        "a": "Ruxsat bor",
+        "b": "Faqat transport vositasi texnik nosoz bo‘lsa",
+        "c": "Taqiqlanadi"
+      },
+      "explanation": "1.11.2 xavfli burilish va 1.34.2 burilish yo‘nalishi belgilari ko‘rinish cheklangan keskin burilish haqida ogohlantiradi. Ular tuproq yo‘lga o‘ngga burilishni taqiqlamaydi."
+    },
+    "abm-01-03": {
+      "question": "Yo‘lovchini mindirish uchun ko‘rsatilgan joyda to‘xtash mumkinmi?",
+      "answers": {
+        "a": "Mumkin",
+        "b": "Faqat taksi boshqarsangiz mumkin",
+        "c": "Mumkin emas"
+      },
+      "explanation": "3.28 belgisi uzoq muddatli to‘xtab turishni taqiqlaydi, ammo qisqa to‘xtashni taqiqlamaydi. Shu joyda to‘xtash mumkin."
+    },
+    "abm-01-04": {
+      "question": "Ko‘rsatilgan belgilardan qaysilari moped haydovchilarining harakatini taqiqlaydi?",
+      "answers": {
+        "a": "Faqat А",
+        "b": "Faqat Б",
+        "c": "В va Г",
+        "d": "Barchasi"
+      },
+      "explanation": "Ko‘rsatilgan belgilarning barchasi mopedlar harakatini taqiqlaydi: А — 4.4.1 veloyo‘lak; Б — 5.14.1 jamoat transporti tasmasi; В — 4.5.2 umumiy piyoda va veloyo‘lak; Г — 4.5.4 ajratilgan piyoda va veloyo‘lak. Mopedlarga faqat 5.14.2 velosipedchilar tasmasi belgisi ruxsat beradi, u savolda ko‘rsatilmagan (24.7-band)."
+    },
+    "abm-01-05": {
+      "question": "Chapga burilmoqchisiz. Yengil avtomobilga yo‘l berish uchun qayerda to‘xtash kerak?",
+      "answers": {
+        "a": "Belgi oldida",
+        "b": "Chorraha oldida chiziq yonida",
+        "c": "Chorrahada uzlukli chiziq oldida",
+        "d": "Haydovchi istagan joyda"
+      },
+      "explanation": "2.4 belgisi kesishayotgan yo‘ldagi transportga yo‘l berishni talab qiladi. 1.13 uchburchakli chiziq zarur bo‘lganda to‘xtash joyini bildiradi. Chapga burilishda avtomobilga yo‘l berishingiz kerak."
+    },
+    "abm-01-06": {
+      "question": "Svetoforning yashil chirog‘i miltillashi nimani anglatadi?",
+      "answers": {
+        "a": "Svetofor nosozligidan ogohlantiradi",
+        "b": "Harakatga ruxsat beradi va tez orada taqiqlovchi chiroq yonishini bildiradi",
+        "c": "Keyingi harakatni taqiqlaydi"
+      },
+      "explanation": "Yashil chiroq odatda 3–4 soniya miltillaydi. Bu haydovchiga sharoitga qarab avvalgi tezlikda davom etish, tezlikni biroz oshirish yoki to‘liq to‘xtashgacha sekinlashishni oldindan tanlash imkonini beradi (6.2-band)."
+    },
+    "abm-01-07": {
+      "question": "Haydovchi qachon burilish chiroqlari bilan yoki qo‘l orqali ishora berishi shart?",
+      "answers": {
+        "a": "Harakatni boshlash yoki tasmani almashtirishdan oldin",
+        "b": "Burilish yoki qayrilib olishdan oldin",
+        "c": "To‘xtashdan oldin",
+        "d": "Barcha ko‘rsatilgan holatlarda"
+      },
+      "explanation": "Harakatni boshlash, tasmani almashtirish, burilish, qayrilish va to‘xtashdan oldin ishora beriladi. Chiroqlar yo‘q yoki nosoz bo‘lsa, qo‘l bilan ishora bering. Manevr xavf va to‘siq tug‘dirmasligi kerak (8.1-band)."
+    },
+    "abm-01-08": {
+      "question": "O‘ngga burilishda qanday harakat qilishingiz kerak?",
+      "answers": {
+        "a": "O‘ng tasmaga o‘tib, keyin burilish",
+        "b": "Ikkinchi tasmada chorrahagacha davom etib, keyin burilish",
+        "c": "Ikkala variant ham mumkin"
+      },
+      "explanation": "Yo‘l chizig‘i ikkala tasmadan ham o‘ngga burilishga ruxsat beradi. Burilishda tanlangan tasmangizni saqlang (1.18 chiziq, 8.5-band)."
+    },
+    "abm-01-09": {
+      "question": "Qaysi yo‘nalish bo‘ylab qayrilib olish mumkin?",
+      "answers": {
+        "a": "Faqat А bo‘ylab",
+        "b": "Faqat Б bo‘ylab",
+        "c": "Ko‘rsatilgan har qanday yo‘nalishda"
+      },
+      "explanation": "Chorrahadan o‘ng tomonlama harakatga muvofiq o‘z yo‘l tomoningizga chiqish kerak. Б yo‘nalishi kesishayotgan yo‘lda qarama-qarshi harakat tomoniga olib chiqadi va chapdan kelayotgan transport bilan ro‘parama-ro‘para to‘qnashuv xavfini tug‘diradi. А bo‘ylab qayriling (8.6-band)."
+    },
+    "abm-01-10": {
+      "question": "Aholi punktidan tashqarida yengil avtomobilda chap tasmada qanday tezlikda davom etish mumkin?",
+      "answers": {
+        "a": "50 km/soatdan oshmasligi kerak",
+        "b": "50 dan kam emas va 70 dan oshmasligi kerak",
+        "c": "50 dan kam emas va 90 dan oshmasligi kerak"
+      },
+      "explanation": "4.6 belgisi va 8.14 qo‘shimcha belgisi chap tasmada kamida 50 km/soatni talab qiladi. Bu joyda yengil avtomobil uchun eng yuqori tezlik 90 km/soat (10.3-band)."
+    },
+    "abm-01-11": {
+      "question": "Aholi punktidan tashqarida yengil avtomobil haydovchisi shu yo‘nalishda yuk mashinalaridan o‘zib ketishi mumkinmi?",
+      "answers": {
+        "a": "Mumkin",
+        "b": "Faqat yuk mashinalari 30 km/soatdan sekin yursa",
+        "c": "Mumkin emas"
+      },
+      "explanation": "To‘rt va undan ko‘p tasmali ikki tomonlama yo‘lda qarama-qarshi tasmaga chiqib quvib o‘tish taqiqlanadi. Manevr qoidalariga rioya qilib, o‘z tomoningizda o‘zib ketish, shu jumladan ko‘rsatilgan yo‘nalishda, mumkin (9.2-band)."
+    },
+    "abm-01-12": {
+      "question": "Qaysi shartda ko‘rsatilgan joyda avtomobilni to‘xtab turish uchun qoldirish mumkin?",
+      "answers": {
+        "a": "Faqat uzluksiz chiziqqacha masofa kamida 3 m bo‘lsa",
+        "b": "Faqat kesishayotgan qatnov qismi chetigacha masofa kamida 5 m bo‘lsa",
+        "c": "Har ikkala shart bajarilsa"
+      },
+      "explanation": "Ikkala minimal masofaga ham rioya qilish kerak. Bu joyda piyodalar o‘tish joyidan keyin to‘xtash va to‘xtab turish mumkin (12.4-band)."
+    },
+    "abm-01-13": {
+      "question": "O‘ngga burilishda kimga yo‘l berishingiz kerak?",
+      "answers": {
+        "a": "Faqat velosipedchiga",
+        "b": "Faqat piyodalarga",
+        "c": "Piyodalar va velosipedchiga",
+        "d": "Hech kimga"
+      },
+      "explanation": "O‘ngga yoki chapga burilishda kirayotgan yo‘lingizni kesib o‘tayotgan piyodalar, shaxsiy harakatlanish vositasi foydalanuvchilari va velosipedchilarga yo‘l bering. Bu tartibga solingan va solinmagan chorrahalarga taalluqli (13.1-band)."
+    },
+    "abm-01-14": {
+      "question": "Chorrahadan to‘g‘ri o‘tmoqchisiz. Kimga yo‘l berishingiz kerak?",
+      "answers": {
+        "a": "Ikkala tramvayga",
+        "b": "Faqat А tramvayiga",
+        "c": "Faqat Б tramvayiga",
+        "d": "Hech kimga"
+      },
+      "explanation": "Teng ahamiyatli chorrahada tramvaylar relssiz transportdan ustun. Tramvaylar o‘zaro o‘ng qo‘l qoidasiga amal qiladi. Avval Б, keyin А, so‘ng siz o‘tasiz (13.11-band)."
+    },
+    "abm-01-15": {
+      "question": "Chapga burilishda kimga yo‘l berishingiz shart?",
+      "answers": {
+        "a": "Faqat avtobusga",
+        "b": "Faqat yengil avtomobilga",
+        "c": "Hech kimga"
+      },
+      "explanation": "Asosiy yo‘l yo‘nalishini o‘zgartiradi. Asosiy yo‘ldagilar o‘zaro o‘ng qo‘l qoidasiga amal qiladi; ikkinchi darajali yo‘ldagi mashina yo‘l beradi. Avval siz, keyin avtobus, so‘ng yengil mashina o‘tadi (13.9–13.11-bandlar)."
+    },
+    "abm-01-16": {
+      "question": "Belgidan keyin eng ko‘pi bilan qanday tezlikda yurish mumkin?",
+      "answers": {
+        "a": "60 km/soat",
+        "b": "50 km/soat",
+        "c": "30 km/soat",
+        "d": "20 km/soat"
+      },
+      "explanation": "5.21 belgisi turar joy hududini bildiradi. Bu hududda maksimal tezlik 20 km/soat (10.2-band)."
+    },
+    "abm-01-17": {
+      "question": "Mototsiklda yo‘lovchi tashish uchun haydovchida qanday guvohnoma bo‘lishi kerak?",
+      "answers": {
+        "a": "A toifasi yoki A1 kichik toifasi",
+        "b": "Istalgan toifa yoki kichik toifa bo‘yicha kamida 2 yillik",
+        "c": "Faqat A toifasi yoki A1 kichik toifasi bo‘yicha kamida 2 yillik"
+      },
+      "explanation": "Mototsiklda yo‘lovchi tashuvchi haydovchi A yoki A1 guvohnomasiga kamida ikki yil ega bo‘lishi kerak (22.2(1)-band)."
+    },
+    "abm-01-18": {
+      "question": "Qaysi nosozlikda transport vositasidan foydalanish mumkin?",
+      "answers": {
+        "a": "Yoqilg‘i bakining qulflash moslamalari ishlamasa",
+        "b": "Haydovchi o‘rindig‘i sozlash va mahkamlash mexanizmi ishlamasa",
+        "c": "Old oynaga havo puflash moslamasi ishlamasa",
+        "d": "Oynani ko‘tarish moslamasi ishlamasa"
+      },
+      "explanation": "Oynani ko‘tarish moslamasi nosozligidan boshqa ko‘rsatilgan nosozliklar foydalanishni taqiqlovchi ro‘yxatga kiritilgan (8.3 va 9.2-bandlar)."
+    },
+    "abm-01-19": {
+      "question": "Avtomobilning o‘ng g‘ildiraklari mustahkamlanmagan nam yo‘l yoqasiga chiqib ketsa, nima tavsiya etiladi?",
+      "answers": {
+        "a": "Tormozlab butunlay to‘xtash",
+        "b": "Tormozlab avtomobilni asta qatnov qismiga yo‘naltirish",
+        "c": "Tormozlamasdan avtomobilni asta qatnov qismiga yo‘naltirish"
+      },
+      "explanation": "Turli ilashish kuchlari avtomobilni burib yuborishi mumkin. Tezlikni o‘zgartirmasdan avtomobilni ravon qatnov qismiga qaytaring."
+    },
+    "abm-01-20": {
+      "question": "Haydovchining reaksiya vaqti deganda nima tushuniladi?",
+      "answers": {
+        "a": "Xavfni payqashdan transportning to‘liq to‘xtashigacha bo‘lgan vaqt",
+        "b": "Xavfni payqashdan uni bartaraf etish choralarini boshlashgacha bo‘lgan vaqt",
+        "c": "Oyoqni gaz pedalidan tormoz pedaliga o‘tkazish uchun zarur vaqt"
+      },
+      "explanation": "Reaksiya vaqti xavfni payqashdan uni oldini olish uchun harakat boshlashgacha bo‘lgan oraliqdir. U yosh va holatga bog‘liq; sekin reaksiya tezlikni kamaytirish bilan qoplanadi."
+    }
+  }
+}

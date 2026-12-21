@@ -1,0 +1,112 @@
+/* Shared visual system. Change tokens here to update the landing, trainer and UI kit. */
+:root {
+  /* Palette */
+  --ink: #262924;
+  --ink-raised: #363b32;
+  --ink-border: #454b3f;
+  --on-dark: #f8f9f5;
+  --on-dark-muted: #d3d8cb;
+  --on-dark-subtle: #a6ae9b;
+  --canvas: #edf0e7;
+  --paper: #f8f9f5;
+  --white: #ffffff;
+  --surface-muted: #ecefe7;
+  --line: #dfe4d8;
+  --muted: #60665b;
+  --subtle: #747a6f;
+  --lime: #d9fa48;
+  --lime-hover: #c9ef33;
+  --lime-light: #efffb1;
+  --accent-ink: #485e28;
+  --focus: #88a934;
+  --green: #316840;
+  --success-bg: #eff8e4;
+  --red: #a8383b;
+  --danger-bg: #fff0ee;
+  /* Demonstration sign illustrations (replace with official ticket assets). */
+  --sign-red: #c72e35;
+  --sign-blue: #225cb4;
+  --sign-yellow: #f9d853;
+  --signal-red: #e44846;
+  --signal-yellow: #f4d24b;
+  --signal-green: #79d449;
+
+  /* Geometry. Each nested level decreases by five pixels. */
+  --radius-card: 20px;
+  --radius-nested: 15px;
+  --radius-control: 10px;
+  --radius-small: 5px;
+  --radius-pill: 999px;
+  --radius-round: 50%;
+  /* Spacing: 4 px base grid. Use the role tokens for shared layouts. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --page-gutter: var(--space-12);
+  --page-top: var(--space-8);
+  --section-space: var(--space-16);
+  --grid-gap: var(--space-4);
+  --card-padding: var(--space-6);
+  --panel-padding: var(--space-8);
+  --nested-padding: var(--space-4);
+  --control-padding: var(--space-3);
+  --control-gap: var(--space-2);
+
+  /* Elevation: drop shadows on flat, solid-color surfaces */
+  --shadow-low: 0 1px 2px rgb(38 41 36 / .07), 0 5px 12px rgb(38 41 36 / .05);
+  --shadow-mid: 0 2px 6px rgb(38 41 36 / .07), 0 12px 25px rgb(38 41 36 / .09);
+  --shadow-high: 0 3px 8px rgb(38 41 36 / .08), 0 20px 42px rgb(38 41 36 / .14);
+
+  /* IconaMoon Bold grid sizes */
+  --icon-sm: 16px;
+  --icon-md: 20px;
+  --icon-lg: 24px;
+
+  /* Typography */
+  --font-ui: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 22px;
+  --text-xl: 32px;
+  --text-display: clamp(36px, 5.2vw, 68px);
+  --text-display-mobile: clamp(34px, 8.5vw, 48px);
+  --leading-body: 1.55;
+  --leading-heading: 1.22;
+  --leading-display: 1.12;
+  --leading-metric: 1.1;
+  --leading-caption: 1.4;
+  --tracking-normal: normal;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}
+
+@media (max-width: 980px) {
+  :root {
+    --page-gutter: var(--space-6);
+    --page-top: var(--space-5);
+    --section-space: var(--space-12);
+    --card-padding: var(--space-5);
+    --panel-padding: var(--space-6);
+    --grid-gap: var(--space-3);
+    --nested-padding: var(--space-3);
+  }
+}
+
+@media (max-width: 700px) {
+  :root {
+    --page-gutter: var(--space-4);
+    --page-top: var(--space-4);
+    --section-space: var(--space-10);
+    --card-padding: var(--space-4);
+  }
+}

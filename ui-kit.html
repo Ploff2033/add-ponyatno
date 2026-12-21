@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>ПДД понятно · UI kit</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="icons.css">
+  <link rel="stylesheet" href="ui-kit.css">
+  <script defer src="locales.js"></script>
+  <script defer src="questions.js"></script>
+  <script defer src="ui-kit.js"></script>
+</head>
+<body>
+  <div class="page-shell kit-shell">
+    <header class="topbar">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>пдд<span class="brand-light">понятно</span></span></a>
+      <a class="kit-back" href="/"><span class="icon icon-arrow-left icon-sm" aria-hidden="true"></span> Лендинг</a>
+    </header>
+    <main class="kit-main">
+      <div class="kit-intro"><span class="section-label">Дизайн-система</span><h1>UI kit</h1><p>Общие токены и компоненты лендинга и тренажёра.</p></div>
+      <section class="kit-section"><h2>Палитра</h2><div class="kit-swatches">
+        <div class="kit-swatch"><div style="background:var(--lime)"></div><strong>Accent</strong><small data-token="--lime">--lime</small></div>
+        <div class="kit-swatch"><div style="background:var(--lime-light)"></div><strong>Accent soft</strong><small data-token="--lime-light">--lime-light</small></div>
+        <div class="kit-swatch"><div style="background:var(--ink)"></div><strong>Graphite</strong><small data-token="--ink">--ink</small></div>
+        <div class="kit-swatch"><div style="background:var(--paper)"></div><strong>Paper</strong><small data-token="--paper">--paper</small></div>
+        <div class="kit-swatch"><div style="background:var(--surface-muted)"></div><strong>Surface</strong><small data-token="--surface-muted">--surface-muted</small></div>
+        <div class="kit-swatch"><div style="background:var(--muted)"></div><strong>Text secondary</strong><small data-token="--muted">--muted</small></div>
+        <div class="kit-swatch"><div style="background:var(--green)"></div><strong>Success</strong><small data-token="--green">--green</small></div>
+        <div class="kit-swatch"><div style="background:var(--red)"></div><strong>Error</strong><small data-token="--red">--red</small></div>
+      </div></section>
+      <section class="kit-section">
+        <h2>Отступы</h2>
+        <p class="kit-icon-description">Базовый шаг 4 px. Карточки, вложенные блоки и контролы используют общие токены с адаптивными значениями.</p>
+        <div class="kit-spacing">
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-1)"><div class="kit-spacing-bar"></div><small data-token="--space-1">--space-1</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-2)"><div class="kit-spacing-bar"></div><small data-token="--space-2">--space-2</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-3)"><div class="kit-spacing-bar"></div><small data-token="--space-3">--space-3</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-4)"><div class="kit-spacing-bar"></div><small data-token="--space-4">--space-4</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-5)"><div class="kit-spacing-bar"></div><small data-token="--space-5">--space-5</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-6)"><div class="kit-spacing-bar"></div><small data-token="--space-6">--space-6</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-8)"><div class="kit-spacing-bar"></div><small data-token="--space-8">--space-8</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-10)"><div class="kit-spacing-bar"></div><small data-token="--space-10">--space-10</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-12)"><div class="kit-spacing-bar"></div><small data-token="--space-12">--space-12</small></div>
+          <div class="kit-spacing-sample" style="--sample-space:var(--space-16)"><div class="kit-spacing-bar"></div><small data-token="--space-16">--space-16</small></div>
+        </div>
+      </section>
+      <section class="kit-section"><h2>Скругления и объём</h2><div class="kit-columns">
+        <div class="kit-radius feature-card demo-feature"><span class="feature-heading">Карточка · 20 px</span><div class="demo-card"><strong>Вложенный блок · 15 px</strong><p><button class="translation-toggle" type="button">Контрол · 10 px</button></p><span class="kit-small-radius">5 px</span></div></div>
+        <div class="kit-elevation"><div class="kit-elevation-sample low">Low · элементы управления</div><div class="kit-elevation-sample mid">Mid · карточки</div><div class="kit-elevation-sample high">High · акцентные поверхности</div></div>
+      </div></section>
+      <section class="kit-section"><h2>Типографика</h2><div class="kit-type"><div class="kit-title-sample">Водительские права</div><div class="kit-heading-sample">Как работает тренажёр</div><div class="kit-subtitle-sample">Решайте на русском</div><p>Вопросы и ответы всегда остаются на русском языке.</p><small>Пример пояснения · 12 px</small></div></section>
+      <section class="kit-section"><h2>Иконки</h2><p class="kit-icon-description"><a href="https://www.svgrepo.com/collection/icona-moon-bold-ui-icons/">IconaMoon Bold UI</a> · Dariush Habibpour · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Единая сетка 24 px, размеры 16 / 20 / 24 px.</p><div class="kit-icons"><div class="kit-icon-sample"><span class="icon icon-ticket icon-lg" aria-hidden="true"></span><small>ticket</small></div><div class="kit-icon-sample"><span class="icon icon-type icon-lg" aria-hidden="true"></span><small>type</small></div><div class="kit-icon-sample"><span class="icon icon-trend-up icon-lg" aria-hidden="true"></span><small>trend-up</small></div><div class="kit-icon-sample"><span class="icon icon-certificate-badge icon-lg" aria-hidden="true"></span><small>certificate-badge</small></div><div class="kit-icon-sample"><span class="icon icon-swap icon-lg" aria-hidden="true"></span><small>swap</small></div><div class="kit-icon-sample"><span class="icon icon-check icon-lg" aria-hidden="true"></span><small>check</small></div><div class="kit-icon-sample"><span class="icon icon-close icon-lg" aria-hidden="true"></span><small>close</small></div><div class="kit-icon-sample"><span class="icon icon-arrow-left icon-lg" aria-hidden="true"></span><small>arrow-left</small></div><div class="kit-icon-sample"><span class="icon icon-arrow-right icon-lg" aria-hidden="true"></span><small>arrow-right</small></div><div class="kit-icon-sample"><span class="icon icon-arrow-top-right icon-lg" aria-hidden="true"></span><small>arrow-top-right</small></div><div class="kit-icon-sample"><span class="icon icon-chevron-down icon-lg" aria-hidden="true"></span><small>chevron-down</small></div><div class="kit-icon-sample"><span class="icon icon-plus icon-lg" aria-hidden="true"></span><small>plus</small></div><div class="kit-icon-sample"><span class="icon icon-minus icon-lg" aria-hidden="true"></span><small>minus</small></div><div class="kit-icon-sample"><span class="icon icon-restart icon-lg" aria-hidden="true"></span><small>restart</small></div></div></section>
+      <section class="kit-section"><h2>Кнопки и выбор языка</h2><div class="kit-buttons"><button type="button" class="button primary">Попробовать решить билет <span class="arrow" aria-hidden="true"><span class="icon icon-arrow-top-right"></span></span></button><button type="button" class="button dark">Начать <span class="arrow" aria-hidden="true"><span class="icon icon-arrow-top-right"></span></span></button><button type="button" class="button secondary">Разобрать ошибки</button><button type="button" class="translation-toggle"><span class="icon icon-type icon-sm" aria-hidden="true"></span>Показать перевод</button><label class="language-picker"><select id="kit-language" aria-label="Язык интерфейса"><option>🇷🇺 Русский</option></select><span class="icon icon-chevron-down chevron" aria-hidden="true"></span></label></div></section>
+      <section class="kit-section">
+        <h2>Вопрос перед билетом</h2>
+        <div class="segment-dialog kit-segment-dialog">
+          <div class="segment-header">
+            <h3>Как вы получаете водительские права в России?</h3>
+            <button type="button" class="segment-close" aria-label="Закрыть"><span class="icon icon-close icon-sm" aria-hidden="true"></span></button>
+          </div>
+          <div class="answer-list">
+            <button type="button" class="answer-option"><span class="audience-icon" aria-hidden="true"><span class="icon icon-certificate-badge"></span></span><span class="answer-label">Получаю права впервые</span><span class="icon icon-arrow-right icon-sm" aria-hidden="true"></span></button>
+            <button type="button" class="answer-option"><span class="audience-icon" aria-hidden="true"><span class="icon icon-swap"></span></span><span class="answer-label">Меняю иностранные права</span><span class="icon icon-arrow-right icon-sm" aria-hidden="true"></span></button>
+          </div>
+          <button type="button" class="text-button segment-skip">Пропустить и начать билет</button>
+        </div>
+      </section>
+      <section class="kit-section"><h2>Состояния тренировки</h2><div class="kit-columns"><div class="training-card"><div class="trainer-top"><span class="trainer-badge">Вопрос 8 / 20</span></div><div class="progress-track" role="progressbar" aria-label="Прогресс" aria-valuenow="8" aria-valuemin="0" aria-valuemax="20"><div class="progress-fill" style="width:40%"></div></div><div class="answer-list"><button class="answer-option" type="button"><span class="answer-index">1</span><span class="answer-label">Обычный вариант</span></button><button class="answer-option correct" type="button" disabled><span class="answer-index"><span class="icon icon-check icon-sm" aria-hidden="true"></span></span><span class="answer-label">Правильный ответ</span></button><button class="answer-option incorrect" type="button" disabled><span class="answer-index"><span class="icon icon-close icon-sm" aria-hidden="true"></span></span><span class="answer-label">Неверный ответ</span></button></div><div class="translation-feedback"><button type="button" class="feedback-open">Проблема с переводом?</button></div><div class="explanation"><strong class="feedback-good">Верно!</strong><details class="answer-explanation"><summary>Пояснение</summary><p>Пояснение к учебному вопросу.</p><details class="translation-feedback" open><summary>Проблема с переводом?</summary><div class="feedback-form"><label>Что не так?<select name="reason"><option>Неточный перевод</option><option>Непонятная формулировка</option><option>Ошибка в термине</option></select></label><label>Что нужно исправить? (необязательно)<textarea rows="2" maxlength="500"></textarea></label><button class="button secondary" type="button">Отправить отзыв</button></div></details></details></div></div><div class="result-card"><h2>Ваш результат</h2><div class="result-score"><div class="score-tile"><strong>18/20</strong><span>Правильных ответов</span></div><div class="score-tile secondary"><strong>13/20</strong><span>Правильно без перевода</span></div></div><div class="translation-stat">Вопросов с переводом до ответа: <strong>6/20</strong></div><div class="result-actions"><button class="button primary" type="button">Решить следующий билет <span class="icon icon-arrow-top-right" aria-hidden="true"></span></button><button class="button secondary" type="button"><span class="icon icon-restart" aria-hidden="true"></span> Повторить билет</button></div></div></div></section>
+    </main>
+  </div>
+</body>
+</html>

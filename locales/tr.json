@@ -1,0 +1,290 @@
+{
+  "messages": {
+    "navHow": "Nasıl çalışır",
+    "navAudience": "Kimler için",
+    "eyebrow": "Ücretsiz trafik kuralları alıştırması",
+    "heroTitle": "Rusya’da sürücü teorisi sınavı",
+    "heroAccent": "yabancılar için",
+    "heroDescription": "Sınava Rusça hazırlanın. Bir soruyu anlamadığınızda kendi dilinizdeki çeviriyi açın ve kuralları öğrenin.",
+    "start": "Deneme testini çöz",
+    "continue": "Teste devam et",
+    "free": "Ücretsiz",
+    "noSignup": "Kayıt gerekmez",
+    "oneTicket": "1 deneme testi",
+    "ticketLabel": "Deneme testi",
+    "questions": "soru",
+    "ticketText": "Açıklamalarla trafik kuralları alıştırması.",
+    "translateFeature": "İhtiyaç duyduğunda çeviri",
+    "example": "Örnek soru",
+    "showTranslation": "Çeviriyi göster",
+    "hideTranslation": "Çeviriyi gizle",
+    "chooseLanguage": "Çeviri dilini seç",
+    "translateText": "Rusça orijinal metin her zaman görünür.",
+    "progressFeature": "İlerlemeni takip et",
+    "correctAnswers": "Doğru cevap",
+    "independent": "Çevirisiz doğru",
+    "exampleResult": "Örnek sonuç",
+    "howTitle": "Sürücü teorisi sınavına nasıl hazırlanılır?",
+    "howDescription": "İfadeleri kendi hızınızda öğrenin ve giderek daha fazla soruyu bağımsız çözün.",
+    "step1Title": "Dilini seç",
+    "step1Text": "Arayüz ve çeviri anladığın dilde olacak.",
+    "step2Title": "Rusça cevapla",
+    "step2Text": "Soru ve seçeneklerin çevirisini yalnızca gerektiğinde aç.",
+    "step3Title": "Sonucunu incele",
+    "step3Text": "Hataları, açıklamaları ve çevirisiz doğru cevapları gör.",
+    "audienceTitle": "Ehliyet almak ve değiştirmek için",
+    "audienceDescription": "Rusça sınav sorularını anlamakta zorlananlar için teori hazırlığı.",
+    "firstTitle": "İlk sürücü belgeni alıyorsun",
+    "firstText": "Rusya trafik kurallarını ve terimlerini öğren.",
+    "exchangeTitle": "Yabancı sürücü belgeni değiştiriyorsun",
+    "exchangeText": "Teori sınavı gerekliyse bilgilerini tazele.",
+    "bottomTitle": "Sürücü teorisi deneme testini çöz",
+    "bottomText": "20 alıştırma sorusu. Kendi hızında, tarayıcıda.",
+    "footer": "Eğitim prototipi. Alıştırma sonucu resmi sınav sonucu değildir.",
+    "home": "Ana sayfa",
+    "ticket": "Deneme testi",
+    "question": "Soru",
+    "correct": "Doğru!",
+    "wrong": "Yanlış",
+    "explanation": "Açıklama",
+    "next": "Sonraki soru",
+    "finish": "Sonucu gör",
+    "result": "Sonucun",
+    "resultText": "Deneme testini tamamladın.",
+    "usedTranslation": "Cevaplamadan önce çevirisi açılan sorular",
+    "review": "Hataları incele",
+    "repeat": "Testi tekrar çöz",
+    "nextTicket": "Sonraki testi çöz",
+    "noMistakes": "Hata yok. Harika!",
+    "yourAnswer": "Cevabın",
+    "rightAnswer": "Doğru cevap",
+    "nextNotice": "Sonraki testler",
+    "nextNoticeText": "Şu anda ilk test mevcut. Diğerleri hazırlanıyor. Prototipte bildirimler henüz bağlı değil.",
+    "segment": "Rusya’da sürücü belgesini nasıl alacaksın?",
+    "first": "İlk kez alıyorum",
+    "exchange": "Yabancı belgemi değiştiriyorum",
+    "segmentSkip": "Atla ve teste başla",
+    "select": "Bir seçenek seç",
+    "selectHint": "Ekranın üst kısmından dilinizi seçin.",
+    "language": "Arayüz dili",
+    "pageTitle": "Rusya’da yabancılar için sürücü teorisi hazırlığı | PDD Ponyatno",
+    "pageDescription": "Rusya’da yabancılar için ücretsiz sürücü teorisi alıştırması. Ehliyet almak veya değiştirmek için Rusça 20 soru, çeviriler ve açıklamalar.",
+    "navigation": "Gezinme",
+    "trafficLight": "Trafik ışığı",
+    "roadSign": "Trafik işareti",
+    "localeLoadError": "Dil yüklenemedi. Lütfen tekrar dene.",
+    "questionProgress": "Soru {current} / {total}",
+    "score": "{value}/{total}",
+    "ticketNumber": "Deneme testi {number}",
+    "prototypeNote": "V2026.Q3.0 veri kümesinden alınan alıştırma testi. Resmî kaynakla doğrulama henüz tamamlanmadı.",
+    "feedbackReport": "Çeviride sorun mu var?",
+    "feedbackPart": "Sorun nerede?",
+    "feedbackWhole": "Çevirinin tamamı",
+    "feedbackAnswer": "Cevap seçeneği {number}",
+    "feedbackReason": "Sorun nedir?",
+    "feedbackInaccurate": "Hatalı çeviri",
+    "feedbackUnclear": "Anlaşılmayan ifade",
+    "feedbackTerm": "Terim hatası",
+    "feedbackTypo": "Yazım veya dil bilgisi hatası",
+    "feedbackOther": "Başka bir sorun",
+    "feedbackComment": "Ne düzeltilmeli? (isteğe bağlı)",
+    "feedbackSend": "Geri bildirim gönder",
+    "feedbackSending": "Geri bildirim gönderiliyor…",
+    "feedbackSent": "Teşekkürler! Çeviriyi inceleyeceğiz.",
+    "feedbackPending": "Geri bildirim gönderilemedi. Tekrar deneyebilirsin.",
+    "feedbackRetry": "Tekrar gönder",
+    "close": "Kapat",
+    "ticketIllustration": "Sınav sorusunun görseli",
+    "contactTelegram": "Telegram üzerinden yazın",
+    "russianOriginal": "Rusça orijinal metin"
+  },
+  "questions": {
+    "abm-01-01": {
+      "question": "Sürücü hangi durumda zorunlu duruş yapmış olur?",
+      "answers": {
+        "a": "Yayaya yol vermek için yaya geçidinin hemen önünde durduğunda",
+        "b": "Aracın teknik arızası nedeniyle taşıt yolunda durduğunda",
+        "c": "Her iki durumda da"
+      },
+      "explanation": "Zorunlu duruş; teknik arıza, yükün yarattığı tehlike, sürücü veya yolcunun durumu ya da yoldaki engel nedeniyle hareketin durdurulmasıdır (kural 1.2)."
+    },
+    "abm-01-02": {
+      "question": "Toprak yola dönmenize izin veriliyor mu?",
+      "answers": {
+        "a": "Evet",
+        "b": "Yalnızca araçta teknik arıza varsa",
+        "c": "Hayır"
+      },
+      "explanation": "1.11.2 tehlikeli viraj ve 1.34.2 viraj yön levhaları görüşün sınırlı olduğu keskin virajı bildirir. Toprak yola sağa dönmeyi yasaklamazlar."
+    },
+    "abm-01-03": {
+      "question": "Yolcu almak için gösterilen yerde durabilir misiniz?",
+      "answers": {
+        "a": "Evet",
+        "b": "Yalnızca taksi kullanıyorsanız",
+        "c": "Hayır"
+      },
+      "explanation": "3.28 levhası park etmeyi yasaklar, kısa süreli durmayı yasaklamaz. Burada durabilirsiniz."
+    },
+    "abm-01-04": {
+      "question": "Gösterilen levhalardan hangileri moped sürücülerinin ilerlemesini yasaklar?",
+      "answers": {
+        "a": "Yalnızca А",
+        "b": "Yalnızca Б",
+        "c": "В ve Г",
+        "d": "Hepsi"
+      },
+      "explanation": "Gösterilen levhaların hepsi mopedlerin hareketini yasaklar: А — 4.4.1 bisiklet yolu; Б — 5.14.1 toplu taşıma şeridi; В — 4.5.2 ortak yaya ve bisiklet yolu; Г — 4.5.4 ayrılmış yaya ve bisiklet yolu. Yalnızca 5.14.2 bisiklet şeridi levhası mopedlere izin verir, ancak soruda gösterilmemiştir (kural 24.7)."
+    },
+    "abm-01-05": {
+      "question": "Sola dönmek istiyorsunuz. Otomobile yol vermek için nerede durmalısınız?",
+      "answers": {
+        "a": "Levhanın önünde",
+        "b": "Kavşaktan önce yol çizgisinde",
+        "c": "Kavşakta kesik çizginin önünde",
+        "d": "Sürücünün uygun gördüğü herhangi bir yerde"
+      },
+      "explanation": "2.4 levhası kesişen yoldaki araçlara yol vermeyi gerektirir. 1.13 üçgen çizgileri gerektiğinde durulacak yeri gösterir. Sola dönerken otomobile yol vermelisiniz."
+    },
+    "abm-01-06": {
+      "question": "Yeşil trafik ışığının yanıp sönmesi ne anlama gelir?",
+      "answers": {
+        "a": "Trafik ışığındaki arızayı bildirir",
+        "b": "İlerlemeye izin verir ve yakında yasaklayıcı ışığın yanacağını bildirir",
+        "c": "İlerlemeyi yasaklar"
+      },
+      "explanation": "Yeşil ışık genellikle 3–4 saniye yanıp söner. Bu, sürücünün koşullara göre aynı hızla devam etmeye, hızını biraz artırmaya veya tamamen duruncaya kadar yavaşlamaya önceden karar vermesini sağlar (kural 6.2)."
+    },
+    "abm-01-07": {
+      "question": "Sürücü hangi durumlarda yön sinyaliyle veya eliyle işaret vermelidir?",
+      "answers": {
+        "a": "Harekete başlamadan veya şerit değiştirmeden önce",
+        "b": "Dönüşten veya U dönüşünden önce",
+        "c": "Durmadan önce",
+        "d": "Belirtilen tüm durumlarda"
+      },
+      "explanation": "Harekete başlama, şerit değiştirme, dönüş, U dönüşü ve durma öncesinde sinyal verilir. Sinyaller yoksa veya arızalıysa elle işaret verilir. Manevra tehlike ya da engel oluşturmamalıdır (kural 8.1)."
+    },
+    "abm-01-08": {
+      "question": "Sağa dönerken nasıl hareket etmelisiniz?",
+      "answers": {
+        "a": "Sağ şeride geçip sonra dönmelisiniz",
+        "b": "İkinci şeritte kavşağa kadar ilerleyip sonra dönmelisiniz",
+        "c": "Her iki yöntem de mümkündür"
+      },
+      "explanation": "Yol çizgileri iki şeritten de sağa dönüşe izin verir. Dönüş boyunca seçtiğiniz şeridi koruyun (çizgi 1.18, kural 8.5)."
+    },
+    "abm-01-09": {
+      "question": "Hangi güzergâhı izleyerek U dönüşü yapabilirsiniz?",
+      "answers": {
+        "a": "Yalnızca А",
+        "b": "Yalnızca Б",
+        "c": "Gösterilen güzergâhların herhangi biri"
+      },
+      "explanation": "Kavşaktan sağdan trafik kuralına uygun olarak kendi yönünüzdeki yol tarafına çıkmalısınız. Б güzergâhı kesişen yolda karşı trafiğe girer ve soldan yaklaşan araçla kafa kafaya çarpışma riski yaratır. А güzergâhını kullanın (kural 8.6)."
+    },
+    "abm-01-10": {
+      "question": "Yerleşim yeri dışında otomobille sol şeritte hangi hızla ilerleyebilirsiniz?",
+      "answers": {
+        "a": "En fazla 50 km/sa",
+        "b": "En az 50, en fazla 70 km/sa",
+        "c": "En az 50, en fazla 90 km/sa"
+      },
+      "explanation": "4.6 levhası ve 8.14 ek levhası sol şeritte en az 50 km/sa hız gerektirir. Burada otomobiller için azami hız 90 km/sa'dir (kural 10.3)."
+    },
+    "abm-01-11": {
+      "question": "Yerleşim yeri dışında otomobil sürücüsü kamyonları bu güzergâhtan geçebilir mi?",
+      "answers": {
+        "a": "Evet",
+        "b": "Yalnızca kamyonlar 30 km/sa'den yavaş gidiyorsa",
+        "c": "Hayır"
+      },
+      "explanation": "Dört veya daha fazla şeritli çift yönlü yolda karşı şeride çıkarak sollamak yasaktır. Manevra kurallarına uyarak kendi yönündeki şeritlerde araçları geçmek, gösterilen güzergâh dahil, mümkündür (kural 9.2)."
+    },
+    "abm-01-12": {
+      "question": "Sürücü hangi durumda gösterilen yere park edebilir?",
+      "answers": {
+        "a": "Yalnızca sürekli yol çizgisine mesafe en az 3 m ise",
+        "b": "Yalnızca kesişen taşıt yolunun kenarına mesafe en az 5 m ise",
+        "c": "Her iki koşul sağlanırsa"
+      },
+      "explanation": "Her iki asgari mesafe de sağlanmalıdır. Bu yerde yaya geçidinden sonra durmak ve park etmek mümkündür (kural 12.4)."
+    },
+    "abm-01-13": {
+      "question": "Sağa dönerken kime yol vermelisiniz?",
+      "answers": {
+        "a": "Yalnızca bisikletliye",
+        "b": "Yalnızca yayalara",
+        "c": "Yayalara ve bisikletliye",
+        "d": "Hiç kimseye"
+      },
+      "explanation": "Sağa veya sola dönerken girdiğiniz yolu geçen yayalara, kişisel hareketlilik aracı kullanıcılarına ve bisikletlilere yol verin. Kavşağın kontrollü olup olmaması fark etmez (kural 13.1)."
+    },
+    "abm-01-14": {
+      "question": "Kavşaktan düz geçmek istiyorsunuz. Kime yol vermelisiniz?",
+      "answers": {
+        "a": "Her iki tramvaya",
+        "b": "Yalnızca А tramvayına",
+        "c": "Yalnızca Б tramvayına",
+        "d": "Hiç kimseye"
+      },
+      "explanation": "Eş öncelikli kavşakta tramvayların raylı olmayan araçlara önceliği vardır. Tramvaylar kendi aralarında sağdan gelen kuralına uyar. Önce Б, sonra А, en son siz geçersiniz (kural 13.11)."
+    },
+    "abm-01-15": {
+      "question": "Sola dönerken kime yol vermelisiniz?",
+      "answers": {
+        "a": "Yalnızca otobüse",
+        "b": "Yalnızca otomobile",
+        "c": "Hiç kimseye"
+      },
+      "explanation": "Ana yol yön değiştirir. Ana yoldaki araçlar kendi aralarında sağdan gelen kuralına uyar; tali yoldaki araç yol verir. Önce siz, sonra otobüs, sonra otomobil geçer (kurallar 13.9–13.11)."
+    },
+    "abm-01-16": {
+      "question": "Levhanın ilerisinde en fazla hangi hızla ilerleyebilirsiniz?",
+      "answers": {
+        "a": "60 km/sa",
+        "b": "50 km/sa",
+        "c": "30 km/sa",
+        "d": "20 km/sa"
+      },
+      "explanation": "5.21 levhası konut bölgesini gösterir. Buradaki azami hız 20 km/sa'dir (kural 10.2)."
+    },
+    "abm-01-17": {
+      "question": "Motosikletle yolcu taşımak için sürücü hangi sürücü belgesine sahip olmalıdır?",
+      "answers": {
+        "a": "A kategorisi veya A1 alt kategorisi",
+        "b": "Herhangi bir kategori veya alt kategoride en az 2 yıldır",
+        "c": "Yalnızca A kategorisi veya A1 alt kategorisinde en az 2 yıldır"
+      },
+      "explanation": "Motosikletle yolcu taşımak için sürücü en az iki yıldır A veya A1 belgesine sahip olmalıdır (kural 22.2(1))."
+    },
+    "abm-01-18": {
+      "question": "Hangi arıza durumunda aracın kullanılmasına izin verilir?",
+      "answers": {
+        "a": "Yakıt depolarının kilitleme düzenekleri çalışmıyorsa",
+        "b": "Sürücü koltuğunun ayar ve sabitleme mekanizması çalışmıyorsa",
+        "c": "Ön cam havalandırma cihazı çalışmıyorsa",
+        "d": "Cam kaldırma mekanizması çalışmıyorsa"
+      },
+      "explanation": "Cam kaldırma arızası hariç belirtilen tüm arızalar aracın kullanılmasını yasaklayan listede yer alır (madde 8.3, 9.2)."
+    },
+    "abm-01-19": {
+      "question": "Aracın sağ tekerlekleri güçlendirilmemiş ıslak bankete çıktığında ne yapılması önerilir?",
+      "answers": {
+        "a": "Fren yapıp tamamen durmak",
+        "b": "Fren yaparak aracı yumuşakça taşıt yoluna yönlendirmek",
+        "c": "Fren yapmadan aracı yumuşakça taşıt yoluna yönlendirmek"
+      },
+      "explanation": "Farklı tutunma kuvvetleri aracın dönmesine neden olabilir. Hızınızı değiştirmeden aracı yumuşakça taşıt yoluna döndürün."
+    },
+    "abm-01-20": {
+      "question": "Sürücünün tepki süresi nedir?",
+      "answers": {
+        "a": "Tehlikenin fark edilmesinden aracın tamamen durmasına kadar geçen süre",
+        "b": "Tehlikenin fark edilmesinden tehlikeden kaçınmak için önlem almaya başlanmasına kadar geçen süre",
+        "c": "Ayağın gaz pedalından fren pedalına aktarılması için gereken süre"
+      },
+      "explanation": "Tepki süresi, tehlikeyi fark etmekle ondan kaçınmak için harekete geçmek arasındaki süredir. Yaşa ve duruma göre değişir; daha düşük hız yetersiz tepkiyi telafi edebilir."
+    }
+  }
+}

@@ -1,0 +1,95 @@
+/* Layout of the component gallery only; all samples use shared app components. */
+.kit-main {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: var(--section-space) 0;
+}
+.kit-back {
+  padding: 0 var(--space-4);
+  color: var(--on-dark-muted);
+  font-size: var(--text-sm);
+}
+.kit-intro h1 {
+  margin: 0;
+  font-size: var(--text-display);
+  letter-spacing: var(--tracking-normal);
+  line-height: var(--leading-display);
+  font-weight: var(--weight-semibold);
+}
+.kit-intro p { color: var(--muted); margin: var(--space-3) 0 0; }
+.kit-section { margin-top: var(--section-space); }
+.kit-section h2 {
+  font-size: var(--text-xl);
+  letter-spacing: var(--tracking-normal);
+  margin: 0 0 var(--space-4);
+  font-weight: var(--weight-semibold);
+}
+.kit-swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+.kit-swatch {
+  padding: var(--nested-padding);
+  background: var(--white);
+  border: 0;
+  box-shadow: var(--shadow-low);
+  border-radius: var(--radius-card);
+}
+.kit-swatch div {
+  min-height: 70px;
+  border-radius: var(--radius-nested);
+  border: 0;
+  margin-bottom: var(--space-2);
+}
+.kit-swatch strong, .kit-swatch small { display: block; }
+.kit-swatch small { font-size: var(--text-xs); color: var(--muted); overflow-wrap: anywhere; }
+.kit-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gap); }
+.kit-spacing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: var(--grid-gap);
+}
+.kit-spacing-sample {
+  display: grid;
+  gap: var(--control-gap);
+  align-content: start;
+  padding: var(--nested-padding);
+  background: var(--white);
+  border-radius: var(--radius-nested);
+  box-shadow: var(--shadow-low);
+}
+.kit-spacing-bar {
+  width: var(--sample-space);
+  height: var(--space-3);
+  border-radius: var(--radius-small);
+  background: var(--lime);
+}
+.kit-spacing-sample small { font-size: var(--text-xs); color: var(--muted); }
+.kit-radius .demo-card { min-height: 150px; }
+.kit-radius .demo-card p { margin: 0; }
+.kit-small-radius { display: inline-block; padding: var(--space-1); background: var(--surface-muted); border-radius: var(--radius-small); margin-top: var(--space-3); font-size: var(--text-xs); }
+.kit-elevation { display: grid; gap: var(--grid-gap); }
+.kit-elevation-sample { background: var(--white); border: 0; padding: var(--card-padding); border-radius: var(--radius-card); }
+.kit-elevation-sample.low { box-shadow: var(--shadow-low); }
+.kit-elevation-sample.mid { box-shadow: var(--shadow-mid); }
+.kit-elevation-sample.high { box-shadow: var(--shadow-high); }
+.kit-type { background: var(--white); border: 0; border-radius: var(--radius-card); padding: var(--card-padding); box-shadow: var(--shadow-low); }
+.kit-title-sample { font-size: var(--text-display); font-weight: var(--weight-semibold); line-height: var(--leading-display); letter-spacing: var(--tracking-normal); }
+.kit-heading-sample { margin-top: var(--space-4); font-size: var(--text-xl); font-weight: var(--weight-semibold); letter-spacing: var(--tracking-normal); }
+.kit-subtitle-sample { margin-top: var(--space-3); font-size: var(--text-md); font-weight: var(--weight-bold); }
+.kit-type p, .kit-type small { color: var(--muted); }
+.kit-type p { margin: var(--space-2) 0; }
+.kit-buttons { display: flex; align-items: center; flex-wrap: wrap; gap: var(--grid-gap); }
+.kit-buttons .translation-toggle { margin: 0; }
+.kit-segment-dialog { width: 100%; }
+@media (max-width: 700px) {
+  .kit-columns { grid-template-columns: minmax(0, 1fr); }
+  .kit-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.kit-icon-description { color: var(--muted); margin: 0 0 var(--space-4); }
+.kit-icon-description a { text-decoration: underline; text-underline-offset: 3px; }
+.kit-icons { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: var(--grid-gap); }
+.kit-icon-sample { display: grid; justify-items: center; gap: var(--control-gap); padding: var(--nested-padding); background: var(--white); border: 0; border-radius: var(--radius-nested); box-shadow: var(--shadow-low); }
+.kit-icon-sample small { font-size: var(--text-xs); color: var(--muted); text-align: center; }
+.kit-back { display: inline-flex; align-items: center; gap: var(--space-2); }
