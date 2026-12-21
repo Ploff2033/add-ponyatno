@@ -1,4 +1,4 @@
-name: Deploy JS App to Yandex Object Storage
+name: Deploy Static Site to Yandex Object Storage
 
 on:
   push:
@@ -12,21 +12,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: Install dependencies & Build
-        run: |
-          npm install
-          npm run build
-
-      - name: Sync build to Yandex Object Storage
+      - name: Sync files to Yandex Object Storage
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.YC_ACCESS_KEY }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.YC_SECRET_KEY }}
         run: |
-          aws s3 sync ./dist s3://pddponyatno.ru \
+          aws s3 sync ./ s3://pddponyatno.ru \
             --endpoint-url=https://yandexcloud.net \
+            --exclude ".git/*" \
+            --exclude ".github/*" \
+            --exclude "*.md" \
+            --exclude "scripts/*" \
             --delete
