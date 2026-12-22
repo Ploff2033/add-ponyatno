@@ -558,6 +558,7 @@
   demoToggle.disabled = false;
   document.querySelectorAll('[data-action="start"]').forEach(button => { button.disabled = false; });
   updateLocale();
+  analytics.initialize(location.hash==='#ticket'&&attempt?attempt.id:null);
   if(location.hash==='#ticket'&&attempt)showTrainer();else showLanding();
   void flushEvents();
   void flushFeedback();

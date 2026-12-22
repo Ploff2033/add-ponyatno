@@ -23,7 +23,6 @@ const Analytics = (() => {
     let pending = [];
     const key = 'metricaSent:' + counterId;
     const sent = new Set(storage.get(key, []));
-    const visitKey = 'pdd:landingView';
     function goalParams(item) {
       const attrib = safeAttribution(item.attribution);
       const interfaceLocale = item.interfaceLocale || item.locale;
@@ -88,6 +87,16 @@ const Analytics = (() => {
       window.ym.l = Date.now();
       document.head.append(script);
     }
+    function initialize(attemptId=null) {
+      const common=context(attemptId);
+      loadMetrica({
+        ...common,
+        event:'page_view',
+        eventId:uniqueId(),
+        attemptId,
+        timestamp:new Date().toISOString()
+      });
+    }
     async function flush() {
       if(sending || !queue.length || !['http:','https:'].includes(location.protocol)) return;
       sending=true;
@@ -101,6 +110,7 @@ const Analytics = (() => {
     function trackEvent(event, details={}, attemptId=null) {
       const common = context(attemptId);
       if (event==='landing_view') {
+        const visitKey='pdd:landingView:'+(common.testTraffic?'test':counterId||'local');
         try {
           const previous=Number(sessionStorage.getItem(visitKey));
           if(previous && Date.now()-previous<1800000) return;
@@ -121,7 +131,7 @@ const Analytics = (() => {
         else { pending.push(item);loadMetrica(item); }
       }
     }
-    return {trackEvent,flush};
+    return {initialize,trackEvent,flush};
   }
   return {create,safeAttribution,maxErrors};
 })();
