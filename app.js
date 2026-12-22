@@ -72,10 +72,11 @@
   storage.set('attribution',savedAttribution);
   const safeAddress = new URL(location.href);
   for (const key of [...safeAddress.searchParams.keys()]) {
-    if (!['lang','test',...Object.keys(savedAttribution)].includes(key)) safeAddress.searchParams.delete(key);
+    if (!['lang','test','_ym_debug',...Object.keys(savedAttribution)].includes(key)) safeAddress.searchParams.delete(key);
     else if (key in savedAttribution) safeAddress.searchParams.set(key,savedAttribution[key]);
   }
   if (safeAddress.searchParams.get('test')!=='1') safeAddress.searchParams.delete('test');
+  if (!['1','2'].includes(safeAddress.searchParams.get('_ym_debug'))) safeAddress.searchParams.delete('_ym_debug');
   if (!['','#ticket','#home','#how','#audience'].includes(safeAddress.hash)) safeAddress.hash='';
   if (safeAddress.href!==location.href) history.replaceState(history.state,'',safeAddress);
   const channel=telegramLaunch?'telegram':'browser';
