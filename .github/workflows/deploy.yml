@@ -9,13 +9,13 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      PDD_METRICA_ID: ${{ vars.PDD_METRICA_ID || secrets.PDD_METRICA_ID }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Configure Yandex Metrica
-        env:
-          PDD_METRICA_ID: ${{ vars.PDD_METRICA_ID }}
         run: |
           python3 - <<'PY'
           import os
@@ -23,21 +23,20 @@ jobs:
           from pathlib import Path
 
           counter = os.environ.get("PDD_METRICA_ID", "").strip()
-          if counter:
-              if not re.fullmatch(r"[1-9][0-9]{0,14}", counter):
-                  raise SystemExit("PDD_METRICA_ID must be a positive numeric counter ID")
-              path = Path("index.html")
-              html = path.read_text(encoding="utf-8")
-              marker = "<!-- seo-links -->"
-              if html.count(marker) != 1:
-                  raise SystemExit("Missing or repeated HTML configuration marker")
-              path.write_text(
-                  html.replace(marker, f'{marker}\n  <meta name="pdd-metrica-id" content="{counter}">'),
-                  encoding="utf-8",
-              )
-              print("Yandex Metrica configured")
-          else:
-              print("PDD_METRICA_ID is not set; Metrica stays disabled")
+          if not counter:
+              raise SystemExit("PDD_METRICA_ID is missing. Set it in repository Actions Variables or Secrets.")
+          if not re.fullmatch(r"[1-9][0-9]{0,14}", counter):
+              raise SystemExit("PDD_METRICA_ID must be a positive numeric counter ID")
+          path = Path("index.html")
+          html = path.read_text(encoding="utf-8")
+          marker = "<!-- seo-links -->"
+          if html.count(marker) != 1:
+              raise SystemExit("Missing or repeated HTML configuration marker")
+          path.write_text(
+              html.replace(marker, f'{marker}\n  <meta name="pdd-metrica-id" content="{counter}">'),
+              encoding="utf-8",
+          )
+          print("Yandex Metrica configured")
           PY
 
       - name: Sync files to Yandex Object Storage
@@ -55,3 +54,19 @@ jobs:
             --exclude "server.js" \
             --exclude ".DS_Store" \
             --delete
+
+      - name: Verify published Metrica configuration
+        run: |
+          curl --fail --silent --show-error --retry 3 \
+            "https://storage.yandexcloud.net/pddponyatno.ru/index.html?v=${GITHUB_SHA}" \
+            --output "${RUNNER_TEMP}/published-index.html"
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+
+          counter = os.environ["PDD_METRICA_ID"].strip()
+          html = (Path(os.environ["RUNNER_TEMP"]) / "published-index.html").read_text(encoding="utf-8")
+          if f'<meta name="pdd-metrica-id" content="{counter}">' not in html:
+              raise SystemExit("Published index.html does not contain the configured Metrica counter")
+          print("Published Metrica configuration verified")
+          PY
