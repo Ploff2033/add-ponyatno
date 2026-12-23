@@ -671,6 +671,57 @@ button:focus-visible,select:focus-visible,a:focus-visible {
   box-shadow:var(--shadow-mid);
 }
 
+.faq-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:var(--grid-gap);
+  margin-top:var(--space-6);
+}
+
+.faq-item {
+  background:var(--white);
+  border-radius:var(--radius-card);
+  padding:var(--card-padding);
+  box-shadow:var(--shadow-low);
+  min-width:0;
+  overflow-wrap:break-word;
+}
+
+.faq-item h3 {
+  font-size:var(--text-md);
+  line-height:var(--leading-heading);
+  margin:0 0 var(--space-2);
+}
+
+.faq-language-links,.faq-source-links {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:var(--space-2) var(--space-3);
+  margin-top:var(--space-3);
+  font-size:var(--text-sm);
+  color:var(--accent-ink);
+}
+
+.faq-item a {
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+.faq-section + .bottom-cta {
+  margin-top:0;
+}
+
+.faq-section {
+  padding-bottom:var(--space-6);
+}
+
+@media(max-width:700px) {
+  .faq-grid {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+
 .bottom-cta h2 {
   font-size:30px;
   margin:0 0 var(--space-1);

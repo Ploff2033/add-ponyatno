@@ -4,8 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const port = Number(process.env.PDD_PORT || 4173);
-const localeManifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'locales/manifest.json'), 'utf8'));
-const languages = localeManifest.locales;
+const {resolvePageLocale,renderLanding,renderRobots,renderSitemap} = require('./scripts/site-renderer');
 const metricaId = process.env.PDD_METRICA_ID || '';
 if (metricaId && !/^[1-9]\d{0,14}$/.test(metricaId)) throw new Error('Invalid PDD_METRICA_ID');
 const trainingMaxErrors = Number(process.env.PDD_TRAINING_MAX_ERRORS || 0);
@@ -15,9 +14,6 @@ const publicOrigin = process.env.PDD_PUBLIC_ORIGIN ? new URL(process.env.PDD_PUB
 if (publicOrigin && (!['http:', 'https:'].includes(publicOrigin.protocol) || publicOrigin.username || publicOrigin.password || publicOrigin.pathname !== '/' || publicOrigin.search || publicOrigin.hash)) {
   throw new Error('PDD_PUBLIC_ORIGIN must be an HTTP(S) origin');
 }
-const escapeMarkup = value => String(value).replace(/[&<>"']/g, char => ({
-  '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
-}[char]));
 function siteOrigin(request) {
   if (publicOrigin) return publicOrigin.origin;
   try {
@@ -28,38 +24,6 @@ function siteOrigin(request) {
   } catch {
     return `http://localhost:${port}`;
   }
-}
-function localeUrl(origin, code) {
-  const url = new URL('/', origin);
-  url.searchParams.set('lang', code);
-  return url.href;
-}
-function renderLanding(url, origin) {
-  const language = languages.find(item => item.code === url.searchParams.get('lang')) ||
-    languages.find(item => item.code === localeManifest.defaultLocale);
-  const { messages } = JSON.parse(fs.readFileSync(path.join(__dirname, 'locales', `${language.code}.json`), 'utf8'));
-  const canonical = localeUrl(origin, language.code);
-  const alternates = languages.map(item =>
-    `<link rel="alternate" hreflang="${escapeMarkup(item.code)}" href="${escapeMarkup(localeUrl(origin, item.code))}">`
-  );
-  const seoLinks = [
-    `<link rel="canonical" href="${escapeMarkup(canonical)}">`,
-    ...alternates,
-    `<link rel="alternate" hreflang="x-default" href="${escapeMarkup(localeUrl(origin, localeManifest.defaultLocale))}">`,
-    `<meta property="og:url" content="${escapeMarkup(canonical)}">`
-  ].join('\n  ');
-  const label = `${language.flag ? language.flag + ' ' : ''}${language.nativeName}`;
-  return fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8')
-    .replace('<html lang="ru">', `<html lang="${escapeMarkup(language.code)}" dir="${escapeMarkup(language.dir)}">`)
-    .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeMarkup(messages.pageTitle)}</title>`)
-    .replace(/<meta\b[^>]*\sdata-i18n-content="([^"]+)"[^>]*>/g, (tag, key) =>
-      tag.replace(/\scontent="[^"]*"/, () => ` content="${escapeMarkup(messages[key])}"`))
-    .replace(/<[^>]+\sdata-i18n-aria="([^"]+)"[^>]*>/g, (tag, key) =>
-      tag.replace(/\saria-label="[^"]*"/, () => ` aria-label="${escapeMarkup(messages[key])}"`))
-    .replace(/(<([a-z][\w-]*)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)[^<]*(<\/\2>)/gi,
-      (match, opening, element, key, closing) => opening + escapeMarkup(messages[key]) + closing)
-    .replace(/<option value="ru">[^<]*<\/option>/, `<option value="${escapeMarkup(language.code)}">${escapeMarkup(label)}</option>`)
-    .replace('<!-- seo-links -->', () => seoLinks + '\n  <meta name="pdd-metrica-id" content="' + metricaId + '">\n  <meta name="pdd-training-max-errors" content="' + trainingMaxErrors + '">');
 }
 function respond(request, response, type, content) {
   response.writeHead(200, {'Content-Type':type, 'Cache-Control':'no-store', 'X-Content-Type-Options':'nosniff'});
@@ -171,17 +135,17 @@ const server = http.createServer((request,response)=>{
     return;
   }
   const readRequest = request.method === 'GET' || request.method === 'HEAD';
-  if (readRequest && (url.pathname === '/' || url.pathname === '/index.html')) {
-    respond(request, response, types['.html'], renderLanding(url, siteOrigin(request)));
+  const pageLocale=readRequest?resolvePageLocale(url):null;
+  if (pageLocale) {
+    respond(request,response,types['.html'],renderLanding(pageLocale,siteOrigin(request),{metricaId,trainingMaxErrors}));
     return;
   }
   if (readRequest && url.pathname === '/robots.txt') {
-    respond(request, response, 'text/plain; charset=utf-8', `User-agent: *\nAllow: /\nSitemap: ${siteOrigin(request)}/sitemap.xml\n`);
+    respond(request,response,'text/plain; charset=utf-8',renderRobots(siteOrigin(request)));
     return;
   }
   if (readRequest && url.pathname === '/sitemap.xml') {
-    const urls = languages.map(item => `  <url><loc>${escapeMarkup(localeUrl(siteOrigin(request), item.code))}</loc></url>`).join('\n');
-    respond(request, response, 'application/xml; charset=utf-8', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`);
+    respond(request,response,'application/xml; charset=utf-8',renderSitemap(siteOrigin(request)));
     return;
   }
   const filename = readRequest ? publicFile(url.pathname) : null;

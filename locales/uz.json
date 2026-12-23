@@ -96,7 +96,23 @@
     "close": "Yopish",
     "ticketIllustration": "Imtihon savoliga rasm",
     "contactTelegram": "Telegram orqali yozing",
-    "russianOriginal": "Rus tilidagi asl matn"
+    "russianOriginal": "Rus tilidagi asl matn",
+    "faqTitle": "YHQ imtihoniga tayyorgarlik haqida ko‘p beriladigan savollar",
+    "faqLanguagesQ": "YHQ imtihoniga qaysi tillarda tayyorlanish mumkin?",
+    "faqLanguagesA": "PDD Ponyatno interfeys va mashg‘ulot uchun yetti tilni qo‘llab-quvvatlaydi. Imtihon savollari rus tilida qoladi, kerak bo‘lganda tanlangan tildagi tarjimani ochishingiz mumkin.",
+    "faqLanguagesNav": "Sayt tillari",
+    "faqPracticeQ": "Rus tilini yaxshi bilmasam, imtihonga qanday tayyorlanaman?",
+    "faqPracticeA": "Avval savol va javob variantlarini rus tilida o‘qing. Ibora tushunarsiz bo‘lsa, tarjimani oching. Javobdan keyin o‘z tilingizdagi tushuntirishni o‘qing. Asta-sekin ko‘proq savollarga mustaqil javob berishga harakat qiling.",
+    "faqTicketQ": "Mashq biletida nechta savol bor?",
+    "faqTicketA": "ABM toifasidagi 20 savolli bitta mashq bileti mavjud. Yakunda to‘g‘ri javoblar, tarjimadan foydalanilgan savollar soni va tarjimasiz natijani ko‘rasiz.",
+    "faqPriceQ": "To‘lash yoki ro‘yxatdan o‘tish kerakmi?",
+    "faqPriceA": "Mashq bileti bepul, ro‘yxatdan o‘tish shart emas. Tilni tanlang va telefon yoki kompyuter brauzerida mashqni boshlang.",
+    "faqExchangeQ": "Chet el guvohnomasini almashtirishda trenajyordan foydalanish mumkinmi?",
+    "faqExchangeA": "Ha. Servis Rossiya haydovchilik guvohnomasini birinchi marta oluvchilar va guvohnomani almashtirishda nazariyaga tayyorlanishi kerak bo‘lgan chet el guvohnomasi egalari uchun mo‘ljallangan.",
+    "faqSourceQ": "Savollar va rasmlar qayerdan olingan?",
+    "faqSourceA": "Trenajyorda uchinchi tomonning V2026.Q3.0 maʼlumotlar to‘plamidan ABM toifasidagi 1-bilet ishlatiladi. Davlat avtomobil inspeksiyasining rasmiy to‘plami bilan solishtirish hali yakunlanmagan. Natija o‘quv mashg‘ulotini aks ettiradi.",
+    "faqDatasetSource": "Maʼlumotlar manbasi",
+    "faqOfficialSource": "Davlat avtomobil inspeksiyasi bo‘limi"
   },
   "questions": {
     "abm-01-01": {

@@ -96,7 +96,23 @@
     "close": "Kapat",
     "ticketIllustration": "Sınav sorusunun görseli",
     "contactTelegram": "Telegram üzerinden yazın",
-    "russianOriginal": "Rusça orijinal metin"
+    "russianOriginal": "Rusça orijinal metin",
+    "faqTitle": "Rusya sürücü teorisi hazırlığı hakkında sık sorulan sorular",
+    "faqLanguagesQ": "Sürücü teorisi sınavına hangi dillerde hazırlanabilirim?",
+    "faqLanguagesA": "PDD Ponyatno arayüz ve çalışma için yedi dil destekler. Sınav soruları Rusça kalır; gerektiğinde seçtiğiniz dildeki çeviriyi açabilirsiniz.",
+    "faqLanguagesNav": "Site dilleri",
+    "faqPracticeQ": "Rusçam yetersizse sınava nasıl hazırlanabilirim?",
+    "faqPracticeA": "Önce soruyu ve cevap seçeneklerini Rusça okuyun. İfade anlaşılmıyorsa çeviriyi açın. Cevaptan sonra açıklamayı kendi dilinizde okuyun. Zamanla daha fazla soruyu kendi başınıza çözmeye çalışın.",
+    "faqTicketQ": "Deneme testinde kaç soru var?",
+    "faqTicketA": "ABM kategorisinde 20 soruluk bir deneme testi vardır. Sonunda doğru cevap sayısını, çeviri kullandığınız soru sayısını ve çevirisiz sonucunuzu görürsünüz.",
+    "faqPriceQ": "Ücret ödemem veya kayıt olmam gerekiyor mu?",
+    "faqPriceA": "Deneme testi ücretsizdir, kayıt gerekmez. Dilinizi seçin ve telefon ya da bilgisayar tarayıcısından başlayın.",
+    "faqExchangeQ": "Yabancı sürücü belgesini değiştirirken kullanabilir miyim?",
+    "faqExchangeA": "Evet. Hizmet Rusya’da ilk kez sürücü belgesi alacak kişiler ve değişim sırasında teori sınavına hazırlanması gereken yabancı belge sahipleri için tasarlanmıştır.",
+    "faqSourceQ": "Sorular ve görseller nereden geliyor?",
+    "faqSourceA": "Alıştırmada üçüncü taraf V2026.Q3.0 veri kümesindeki ABM kategorisinin 1 numaralı bileti kullanılır. Devlet Trafik Müfettişliğinin resmî setiyle doğrulama henüz tamamlanmadı. Sonuç alıştırma performansını gösterir.",
+    "faqDatasetSource": "Kaynak veri kümesi",
+    "faqOfficialSource": "Devlet Trafik Müfettişliği bölümü"
   },
   "questions": {
     "abm-01-01": {

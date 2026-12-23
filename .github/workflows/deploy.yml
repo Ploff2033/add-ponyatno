@@ -11,33 +11,16 @@ jobs:
     runs-on: ubuntu-latest
     env:
       PDD_METRICA_ID: ${{ vars.PDD_METRICA_ID || secrets.PDD_METRICA_ID }}
+      PDD_PUBLIC_ORIGIN: https://pddponyatno.ru
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Configure Yandex Metrica
+      - name: Build localized pages and configure Yandex Metrica
         run: |
-          python3 - <<'PY'
-          import os
-          import re
-          from pathlib import Path
-
-          counter = os.environ.get("PDD_METRICA_ID", "").strip()
-          if not counter:
-              raise SystemExit("PDD_METRICA_ID is missing. Set it in repository Actions Variables or Secrets.")
-          if not re.fullmatch(r"[1-9][0-9]{0,14}", counter):
-              raise SystemExit("PDD_METRICA_ID must be a positive numeric counter ID")
-          path = Path("index.html")
-          html = path.read_text(encoding="utf-8")
-          marker = "<!-- seo-links -->"
-          if html.count(marker) != 1:
-              raise SystemExit("Missing or repeated HTML configuration marker")
-          path.write_text(
-              html.replace(marker, f'{marker}\n  <meta name="pdd-metrica-id" content="{counter}">'),
-              encoding="utf-8",
-          )
-          print("Yandex Metrica configured")
-          PY
+          node scripts/check-locales.js
+          node scripts/build-static.js "${RUNNER_TEMP}/pdd-rendered"
+          cp -R "${RUNNER_TEMP}/pdd-rendered/." .
 
       - name: Sync files to Yandex Object Storage
         env:
@@ -68,5 +51,7 @@ jobs:
           html = (Path(os.environ["RUNNER_TEMP"]) / "published-index.html").read_text(encoding="utf-8")
           if f'<meta name="pdd-metrica-id" content="{counter}">' not in html:
               raise SystemExit("Published index.html does not contain the configured Metrica counter")
-          print("Published Metrica configuration verified")
+          if '<link rel="canonical" href="https://pddponyatno.ru/ru.html">' not in html or 'id="faq-title"' not in html:
+              raise SystemExit("Published index.html is missing SEO or FAQ content")
+          print("Published Metrica and SEO configuration verified")
           PY

@@ -96,7 +96,23 @@
     "close": "Close",
     "ticketIllustration": "Illustration for the exam question",
     "contactTelegram": "Message me on Telegram",
-    "russianOriginal": "Russian original"
+    "russianOriginal": "Russian original",
+    "faqTitle": "Frequently asked questions about Russian driving theory",
+    "faqLanguagesQ": "Which languages can I study Russian driving theory in?",
+    "faqLanguagesA": "PDD Ponyatno supports seven interface and study languages. Exam questions remain in Russian, and you can reveal a translation into your chosen language when needed.",
+    "faqLanguagesNav": "Site languages",
+    "faqPracticeQ": "How can I prepare if my Russian is limited?",
+    "faqPracticeA": "First read the question and answer options in Russian. Reveal the translation if the wording is unclear. After answering, read the explanation in your language. Gradually try more questions independently.",
+    "faqTicketQ": "How many questions are in the practice test?",
+    "faqTicketA": "One 20-question ABM practice test is available. You will see your correct answers, the number of questions where you used translation, and your score without translation.",
+    "faqPriceQ": "Do I need to pay or register?",
+    "faqPriceA": "The practice test is free and requires no registration. Choose a language and start in the browser on your phone or computer.",
+    "faqExchangeQ": "Can I use the trainer when exchanging a foreign driving licence?",
+    "faqExchangeA": "Yes. It is designed for first-time applicants for a Russian driving licence and holders of foreign licences who need to prepare for the theory test when exchanging their licence.",
+    "faqSourceQ": "Where do the questions and illustrations come from?",
+    "faqSourceA": "The trainer uses ABM ticket No. 1 from the third-party V2026.Q3.0 dataset. Verification against the official State Traffic Inspectorate set is still pending. The score reflects practice performance.",
+    "faqDatasetSource": "Source dataset",
+    "faqOfficialSource": "State Traffic Inspectorate section"
   },
   "questions": {
     "abm-01-01": {

@@ -23,7 +23,8 @@
     const preferences=browserLanguages.length?browserLanguages:[navigator.language||telegramLocale].filter(Boolean);
     detectedLocale=I18n.canonicalTag(preferences[0])||'und';
     autoLocale=I18n.resolve(preferences);
-    const requestedLocale=I18n.language(initialParams.get('lang'))?.code;
+    const pageLocale=location.pathname.match(/^\/([A-Za-z0-9-]+)\.html$/)?.[1];
+    const requestedLocale=I18n.language(pageLocale)?.code||I18n.language(initialParams.get('lang'))?.code;
     let savedLocale=storage.get('languagePreference',undefined);
     let migratingTranslation=false;
     if(savedLocale===undefined){
@@ -77,7 +78,7 @@
   }
   if (safeAddress.searchParams.get('test')!=='1') safeAddress.searchParams.delete('test');
   if (!['1','2'].includes(safeAddress.searchParams.get('_ym_debug'))) safeAddress.searchParams.delete('_ym_debug');
-  if (!['','#ticket','#home','#how','#audience'].includes(safeAddress.hash)) safeAddress.hash='';
+  if (!['','#ticket','#home','#how','#audience','#faq'].includes(safeAddress.hash)) safeAddress.hash='';
   if (safeAddress.href!==location.href) history.replaceState(history.state,'',safeAddress);
   const channel=telegramLaunch?'telegram':'browser';
   const testTraffic = location.protocol==='file:' || ['localhost','127.0.0.1','::1'].includes(location.hostname) || initialParams.get('test')==='1';
@@ -297,12 +298,32 @@
       document.querySelector('meta[property="og:url"]').content=alternate.href;
     }
     const address = new URL(location.href);
-    address.searchParams.set('lang',locale);
+    if(alternate){
+      address.pathname=new URL(alternate.href).pathname;
+      address.searchParams.delete('lang');
+    }else{
+      address.searchParams.set('lang',locale);
+    }
     if (address.href!==location.href) history.replaceState(history.state,'',address);
     document.querySelectorAll('[data-i18n-aria]').forEach(node=>node.setAttribute('aria-label',t(node.dataset.i18nAria)));
     language.value=locale;
     language.setAttribute('aria-label',t('language'));
     document.querySelectorAll('[data-i18n]').forEach(node=>{node.textContent=t(node.dataset.i18n);});
+    const schema=document.getElementById('site-structured-data');
+    if(schema&&alternate){
+      const data=JSON.parse(schema.textContent);
+      const application=data['@graph'].find(item=>item['@type']==='WebApplication');
+      const faq=data['@graph'].find(item=>item['@type']==='FAQPage');
+      Object.assign(application,{url:alternate.href,description:t('pageDescription'),inLanguage:locale});
+      Object.assign(faq,{'@id':alternate.href+'#faq',url:alternate.href,inLanguage:locale});
+      faq.mainEntity=Array.from(document.querySelectorAll('.faq-item')).map(item=>{
+        const links=Array.from(item.querySelectorAll('.faq-language-links a')).map(link=>link.textContent);
+        return {'@type':'Question',name:item.querySelector('h3').textContent,acceptedAnswer:{
+          '@type':'Answer',text:item.querySelector('p').textContent+(links.length?' '+links.join(', ')+'.':'')
+        }};
+      });
+      schema.textContent=JSON.stringify(data);
+    }
     document.querySelector('.prototype-note').hidden = TICKET.status === 'official';
     document.querySelectorAll('[data-action="start"] [data-i18n]').forEach(node=>{node.textContent=attempt?(attempt.complete?t('finish'):t('continue')):t('start');});
     updateDemo();
@@ -544,6 +565,16 @@
   demoToggle.addEventListener('click',()=>{
     if(!hasTranslation()){demoPending=true;focusTranslationLanguage();return;}
     demoOpen=!demoOpen;updateDemo();
+  });
+  document.querySelectorAll('[data-language-code]').forEach(link=>{
+    link.addEventListener('click',event=>{
+      if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||language.disabled) return;
+      event.preventDefault();
+      if(language.value!==link.dataset.languageCode){
+        language.value=link.dataset.languageCode;
+        language.dispatchEvent(new Event('change'));
+      }
+    });
   });
   document.querySelector('.brand').addEventListener('click',event=>{event.preventDefault();navigate('#home');});
   window.addEventListener('hashchange',()=>{if(location.hash==='#ticket')showTrainer();else showLanding();});
