@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>ПДД понятно</title>
+  <defs>
+    <clipPath id="mark">
+      <rect width="32" height="32" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#mark)">
+    <rect width="32" height="32" fill="#d9fa48"/>
+    <rect x="8" y="-1" width="8" height="34" rx="4" fill="#262924" transform="rotate(31 12 16)"/>
+    <rect x="20" y="-2" width="8" height="21" rx="4" fill="#262924" transform="rotate(31 24 8.5)"/>
+  </g>
+</svg>

@@ -31,13 +31,15 @@ function respond(request, response, type, content) {
 }
 const files = {
   '/': 'index.html', '/index.html': 'index.html', '/styles.css': 'styles.css',
+  '/favicon.ico': 'favicon.ico', '/assets/brand/favicon.svg': 'assets/brand/favicon.svg',
+  '/assets/brand/favicon.png': 'assets/brand/favicon.png', '/assets/brand/social-cover.png': 'assets/brand/social-cover.png',
   '/tokens.css': 'tokens.css', '/icons.css': 'icons.css', '/locales.js': 'locales.js', '/questions.js': 'questions.js',
   '/app.js': 'app.js', '/glossary.js': 'glossary.js', '/analytics.js': 'analytics.js', '/ui-kit.html': 'ui-kit.html', '/ui-kit.css': 'ui-kit.css', '/ui-kit.js': 'ui-kit.js'
 };
 const types = {
   '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8',
   '.js':'text/javascript; charset=utf-8', '.json':'application/json; charset=utf-8',
-  '.png':'image/png', '.jpg':'image/jpeg', '.jpeg':'image/jpeg', '.webp':'image/webp', '.svg':'image/svg+xml'
+  '.ico':'image/x-icon', '.png':'image/png', '.jpg':'image/jpeg', '.jpeg':'image/jpeg', '.webp':'image/webp', '.svg':'image/svg+xml'
 };
 function publicFile(pathname) {
   if (Object.hasOwn(files, pathname)) return files[pathname];

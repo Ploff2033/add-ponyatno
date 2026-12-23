@@ -90,6 +90,7 @@ function renderPage(code, origin, {metricaId='', trainingMaxErrors=0, assetVersi
   if (!language) throw new Error('Unsupported page locale: ' + code);
   const {messages} = JSON.parse(fs.readFileSync(path.join(root,'locales',code+'.json'),'utf8'));
   const canonical = localeUrl(origin, code, page);
+  const socialImage = new URL('/assets/brand/social-cover.png',origin).href;
   const alternates = languages.map(item =>
     `<link rel="alternate" hreflang="${escapeMarkup(item.code)}" href="${escapeMarkup(localeUrl(origin,item.code,page))}">`
   );
@@ -99,6 +100,13 @@ function renderPage(code, origin, {metricaId='', trainingMaxErrors=0, assetVersi
     ...alternates,
     `<link rel="alternate" hreflang="x-default" href="${escapeMarkup(localeUrl(origin,manifest.defaultLocale,page))}">`,
     `<meta property="og:url" content="${escapeMarkup(canonical)}">`,
+    `<meta property="og:image" content="${escapeMarkup(socialImage)}">`,
+    '<meta property="og:image:type" content="image/png">',
+    '<meta property="og:image:width" content="1200">',
+    '<meta property="og:image:height" content="630">',
+    '<meta property="og:image:alt" content="ПДД понятно">',
+    `<meta name="twitter:image" content="${escapeMarkup(socialImage)}">`,
+    '<meta name="twitter:image:alt" content="ПДД понятно">',
     `<meta name="pdd-metrica-id" content="${escapeMarkup(metricaId)}">`,
     `<meta name="pdd-training-max-errors" content="${escapeMarkup(trainingMaxErrors)}">`,
     `<script type="application/ld+json" id="site-structured-data">${data}</script>`
