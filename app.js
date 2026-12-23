@@ -78,7 +78,7 @@
   }
   if (safeAddress.searchParams.get('test')!=='1') safeAddress.searchParams.delete('test');
   if (!['1','2'].includes(safeAddress.searchParams.get('_ym_debug'))) safeAddress.searchParams.delete('_ym_debug');
-  if (!['','#ticket','#home','#how','#audience','#faq'].includes(safeAddress.hash)) safeAddress.hash='';
+  if (!['','#ticket','#home','#how','#audience','#faq','#glossary'].includes(safeAddress.hash)) safeAddress.hash='';
   if (safeAddress.href!==location.href) history.replaceState(history.state,'',safeAddress);
   const channel=telegramLaunch?'telegram':'browser';
   const testTraffic = location.protocol==='file:' || ['localhost','127.0.0.1','::1'].includes(location.hostname) || initialParams.get('test')==='1';

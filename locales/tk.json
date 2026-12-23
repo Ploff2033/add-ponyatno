@@ -1,0 +1,342 @@
+{
+  "messages": {
+    "navHow": "Nähili işleýär",
+    "navAudience": "Kimler üçin",
+    "eyebrow": "Mugt ýol hereketi düzgünleri boýunça türgenleşik",
+    "heroTitle": "Russiýada ýol hereketi düzgünleri boýunça synag",
+    "heroAccent": "daşary ýurtlular üçin",
+    "heroDescription": "Synaga rus dilinde taýýarlanyň. Soraga düşünmeseňiz, öz diliňizdäki terjimäni açyp, düzgünlere düşüniň.",
+    "start": "Synag biletini çözüp görüň",
+    "continue": "Bileti dowam etdirmek",
+    "free": "Mugt",
+    "noSignup": "Hasaba durmazdan",
+    "oneTicket": "1 okuw bileti",
+    "ticketLabel": "Synag bileti",
+    "questions": "sorag",
+    "ticketText": "Ýol hereketiniň düzgünleri boýunça düşündirişli türgenleşik.",
+    "translateFeature": "Isleg boýunça terjime",
+    "example": "Soragyň mysaly",
+    "showTranslation": "Terjimäni görkezmek",
+    "hideTranslation": "Terjimäni gizlemek",
+    "chooseLanguage": "Terjime dilini saýlaň",
+    "translateText": "Rus dilindäki asyl tekst hemişe görünýär.",
+    "progressFeature": "Netijeleriň görkezilişi",
+    "correctAnswers": "Dogry jogaplar",
+    "independent": "Terjimesiz dogry jogaplar",
+    "exampleResult": "Netijäniň mysaly",
+    "howTitle": "Ýol hereketi düzgünleri boýunça synaga nähili taýýarlanmaly",
+    "howDescription": "Soraglaryň manysyna öz tizligiňizde düşüniň we kem-kemden has köp soragy özbaşdak çözüň.",
+    "step1Title": "Dili saýlaň",
+    "step1Text": "Interfeýs we terjime size düşnükli dilde bolar.",
+    "step2Title": "Rus dilinde çözüň",
+    "step2Text": "Soragyň we jogaplaryň terjimesini diňe zerur bolanda açyň.",
+    "step3Title": "Netijäňizi öwreniň",
+    "step3Text": "Ýalňyşlaryňyzy, düşündirişleri we terjimesiz dogry jogaplaryň sanyny görüň.",
+    "audienceTitle": "Sürüjilik şahadatnamasyny almak we çalyşmak üçin",
+    "audienceDescription": "Rus dilindäki synag soraglaryna düşünmekde kynçylyk çekýänler üçin nazaryýet taýýarlygy.",
+    "firstTitle": "Ilkinji gezek sürüjilik şahadatnamasyny alýarsyňyz",
+    "firstText": "Russiýanyň ýol hereketi düzgünlerini we adalgalaryny öwreniň.",
+    "exchangeTitle": "Daşary ýurt sürüjilik şahadatnamasyny çalyşýarsyňyz",
+    "exchangeText": "Nazaryýet boýunça synag tabşyrmaly bolsa, bilimiňizi täzeläň.",
+    "bottomTitle": "Ýol hereketi düzgünleri boýunça okuw biletini synap görüň",
+    "bottomText": "20 okuw soragy. Özüňize amatly tizlikde, göni brauzerde.",
+    "footer": "Okuw prototipi. Türgenleşigiň netijesi resmi synagyň netijesi däldir.",
+    "home": "Baş sahypa",
+    "ticket": "Okuw bileti",
+    "question": "Sorag",
+    "correct": "Dogry!",
+    "wrong": "Ýalňyş jogap",
+    "explanation": "Düşündiriş",
+    "next": "Indiki sorag",
+    "finish": "Netijäni görmek",
+    "result": "Siziň netijäňiz",
+    "resultText": "Okuw biletini tamamladyňyz.",
+    "usedTranslation": "Jogapdan öň terjimesi açylan soraglar",
+    "review": "Ýalňyşlary öwrenmek",
+    "repeat": "Bileti gaýtadan çözmek",
+    "nextTicket": "Indiki bileti çözmek",
+    "noMistakes": "Ýalňyş ýok. Berekella!",
+    "yourAnswer": "Siziň jogabyňyz",
+    "rightAnswer": "Dogry jogap",
+    "nextNotice": "Indiki biletler",
+    "nextNoticeText": "Häzir birinji okuw bileti elýeterli. Beýleki biletleri taýýarlaýarys. Prototipde habarnamalar entek işledilmeýär.",
+    "segment": "Russiýada sürüjilik şahadatnamasyny nähili alýarsyňyz?",
+    "first": "Ilkinji gezek sürüjilik şahadatnamasyny alýaryn",
+    "exchange": "Daşary ýurt sürüjilik şahadatnamasyny çalyşýaryn",
+    "segmentSkip": "Geçirip, bilete başlamak",
+    "select": "Bir görnüşi saýlaň",
+    "selectHint": "Ekranyň ýokarky böleginde dili saýlaň.",
+    "language": "Interfeýsiň dili",
+    "pageTitle": "Daşary ýurtlular üçin Russiýanyň ýol hereketi düzgünleri — terjimeli türgenleşik | PDD Ponyatno",
+    "pageDescription": "Russiýada daşary ýurtlular üçin mugt ýol hereketi düzgünleri boýunça türgenleşik. Sürüjilik şahadatnamasyny almak ýa-da çalyşmak üçin rus dilinde 20 sorag, terjime we düşündirişler.",
+    "navigation": "Nawigasiýa",
+    "trafficLight": "Svetofor",
+    "roadSign": "Ýol belgisi",
+    "localeLoadError": "Dili ýükläp bolmady. Gaýtadan synanyşyň.",
+    "questionProgress": "Sorag {current} / {total}",
+    "score": "{value}/{total}",
+    "ticketNumber": "Okuw bileti {number}",
+    "prototypeNote": "V2026.Q3.0 maglumat toplumyndan alnan okuw bileti. Resmi çeşme bilen deňeşdirme entek tamamlanmady.",
+    "feedbackReport": "Terjimede mesele barmy?",
+    "feedbackPart": "Mesele nirede ýüze çykdy?",
+    "feedbackWhole": "Tutuş terjime",
+    "feedbackAnswer": "Jogap görnüşi {number}",
+    "feedbackReason": "Näme nädogry?",
+    "feedbackInaccurate": "Nätakyk terjime",
+    "feedbackUnclear": "Düşnüksiz söz düzümi",
+    "feedbackTerm": "Adalgada ýalňyşlyk",
+    "feedbackTypo": "Ýazuw ýa-da grammatika ýalňyşy",
+    "feedbackOther": "Başga mesele",
+    "feedbackComment": "Näme düzedilmeli? (hökmany däl)",
+    "feedbackSend": "Pikiri ibermek",
+    "feedbackSending": "Pikir iberilýär…",
+    "feedbackSent": "Sag boluň! Terjimäni barlarys.",
+    "feedbackPending": "Pikiri iberip bolmady. Gaýtadan iberip bilersiňiz.",
+    "feedbackRetry": "Gaýtadan ibermek",
+    "close": "Ýapmak",
+    "ticketIllustration": "Synag soragynyň suraty",
+    "contactTelegram": "Telegram-da ýazmak",
+    "russianOriginal": "Rus dilindäki asyl tekst",
+    "faqTitle": "Ýol hereketi düzgünleri boýunça taýýarlyk barada ýygy soralýan soraglar",
+    "faqLanguagesQ": "Ýol hereketi düzgünleri boýunça synaga haýsy dillerde taýýarlanyp bolýar?",
+    "faqLanguagesA": "PDD Ponyatno interfeýs we türgenleşik üçin sekiz dili goldaýar. Synag soraglary rus dilinde galýar, zerur bolanda saýlan diliňizdäki terjimäni açyp bilersiňiz.",
+    "faqLanguagesNav": "Saýtyň dilleri",
+    "faqPracticeQ": "Rus dilini gowy bilmesem, synaga nähili taýýarlanmaly?",
+    "faqPracticeA": "Ilki soragy we jogap görnüşlerini rus dilinde okaň. Düşünmeseňiz, terjimäni açyň. Jogap bereniňizden soň öz diliňizdäki düşündirişi öwreniň. Kem-kemden has köp soragy özbaşdak çözmäge synanyşyň.",
+    "faqTicketQ": "Okuw biletinde näçe sorag bar?",
+    "faqTicketA": "ABM topary boýunça 20 soragdan ybarat bir bilet elýeterli. Tamamlanyňyzdan soň dogry jogaplaryň sanyny, terjime açylan soraglaryň sanyny we terjimesiz netijäňizi görersiňiz.",
+    "faqPriceQ": "Tölemek ýa-da hasaba durmak gerekmi?",
+    "faqPriceA": "Okuw bileti mugt, hasaba durmak gerek däl. Dili saýlap, telefonda ýa-da kompýuterde göni brauzerde türgenleşige başlaň.",
+    "faqExchangeQ": "Daşary ýurt sürüjilik şahadatnamasyny çalyşmak üçin bu türgenleşik ýaramlymy?",
+    "faqExchangeA": "Hawa, hyzmat Russiýanyň sürüjilik şahadatnamasyny ilkinji gezek alýanlar we daşary ýurt şahadatnamasyny çalşanda nazaryýete taýýarlanmaly bolan sürüjiler üçin niýetlenendir.",
+    "faqSourceQ": "Soraglar we suratlar nireden alyndy?",
+    "faqSourceA": "Türgenleşikde üçünji tarap tarapyndan taýýarlanan V2026.Q3.0 maglumat toplumyndaky ABM toparynyň 1-nji bileti ulanylýar. Döwlet awtoinspeksiýasynyň resmi toplumy bilen deňeşdirme entek tamamlanmady. Netije okuw türgenleşigini görkezýär.",
+    "faqDatasetSource": "Asyl maglumat toplumy",
+    "faqOfficialSource": "Döwlet awtoinspeksiýasynyň bölümi",
+    "navGlossary": "Ýol düzgünleriniň sözlügi",
+    "glossaryTitle": "Ýol hereketi düzgünleriniň adalgalarynyň sözlügi",
+    "glossaryIntro": "Okuw biletindäki rusça sözleri öwreniň. Ýönekeý düşündirişler soraglara we jogap görnüşlerine has çalt düşünmäge kömek eder.",
+    "glossaryExample": "Biletden mysal",
+    "glossarySourceNote": "Adalgalar Russiýanyň ýol hereketi düzgünleriniň 1.2-nji bendine we okuw biletine esaslanyp, ýönekeýleşdirilen görnüşde düşündirilýär.",
+    "glossarySource": "Russiýanyň ýol hereketi düzgünleri",
+    "glossaryYieldTerm": "Ýol bermek",
+    "glossaryYieldMeaning": "Hereketde artykmaç hukugy bolan gatnaşyja tizligini ýa-da ugruny üýtgetmäge mejbur etmän geçmäge mümkinçilik bermek.",
+    "glossaryForcedStopTerm": "Mejbury durmak",
+    "glossaryForcedStopMeaning": "Tehniki näsazlyk, ýüküň döredýän howpy, sürüjiniň ýa-da ýolagçynyň ýagdaýy ýa-da ýoldaky päsgelçilik sebäpli hereketi bes etmek.",
+    "glossaryStopTerm": "Durmak",
+    "glossaryStopMeaning": "Bilgeşleýin 5 minuda çenli ýa-da ýolagçylary mündürmek, düşürmek, ýük ýüklemek ýa-da düşürmek zerur bolsa has uzak wagtlap hereketi bes etmek.",
+    "glossaryParkingTerm": "Duralgada durmak",
+    "glossaryParkingMeaning": "Ýolagçylary mündürmek, düşürmek, ýük ýüklemek ýa-da düşürmek bilen baglanyşykly bolmadyk sebäplere görä bilgeşleýin 5 minutdan köp wagt hereketi bes etmek.",
+    "glossaryPassingTerm": "Ozup geçmek we öňe geçmek",
+    "glossaryPassingMeaning": "Öňe geçmek — ugurdaş ulagdan has çalt hereket etmek. Ozup geçmek — garşylykly hereket zolagyna ýa-da ýol tarapyna çykyp, soňra yzyna dolanmak bilen öňe geçmek.",
+    "glossaryLaneChangeTerm": "Hereket zolagyny çalyşmak",
+    "glossaryLaneChangeMeaning": "Hereket ugruny saklap, barýan zolagyňdan ýa-da hataryňdan başga zolaga ýa-da hatara geçmek.",
+    "glossaryUTurnTerm": "Yza öwrülmek",
+    "glossaryUTurnMeaning": "Ulagyň hereket ugruny ters ugra üýtgedýän manýowr.",
+    "glossaryCarriagewayTerm": "Ýoluň ulag gatnawy bölegi",
+    "glossaryCarriagewayMeaning": "Relsde hereket etmeýän ulag serişdeleriniň hereketi üçin niýetlenen ýol bölegi.",
+    "glossaryLaneTerm": "Hereket zolagy",
+    "glossaryLaneMeaning": "Ýoluň ulag gatnawy böleginiň awtoulaglar bir hatarda hereket edip biler ýaly giňlikdäki uzaboýuna bölegi. Çyzyk bilen bellenmedik hem bolup biler.",
+    "glossaryMainRoadTerm": "Esasy ýol",
+    "glossaryMainRoadMeaning": "Ýol hereketi düzgünlerinde bellenen alamatlar boýunça kesişýän ýa-da birleşýän ýola garanyňda artykmaç hukugy bolan ýol.",
+    "glossaryIntersectionTerm": "Ýol çatrygy",
+    "glossaryIntersectionMeaning": "Ýollaryň bir derejede birleşýän, kesişýän ýa-da şahalanýan ýeri. Ýanaşyk çäklerden çykalgalara degişli däl.",
+    "glossaryShoulderTerm": "Ýoluň gyrasy",
+    "glossaryShoulderMeaning": "Ulag gatnawy böleginiň gyrasynda ýerleşýän, örtügi bilen tapawutlanýan ýa-da çyzyk bilen bölünen ýol bölegi.",
+    "glossaryOutsideTerm": "Ilatly ýerden daşarda",
+    "glossaryOutsideMeaning": "Degişli ýol belgileri bilen görkezilýän ilatly ýeriň çäginden daşarda.",
+    "glossaryLimitsTerm": "Az bolmaly däl we köp bolmaly däl",
+    "glossaryLimitsMeaning": "Az bolmaly däl — görkezilen san ýa-da ondan köp. Köp bolmaly däl — görkezilen san ýa-da ondan az.",
+    "glossaryReactionTerm": "Sürüjiniň täsirleniş wagty",
+    "glossaryReactionMeaning": "Sürüjiniň howpy gören pursadyndan onuň öňüni almak üçin herekete başlaýança geçýän wagt."
+  },
+  "questions": {
+    "abm-01-01": {
+      "question": "Haýsy ýagdaýda sürüji mejbury durar?",
+      "answers": {
+        "a": "Pyýada ýol bermek üçin göni pyýada geçelgesiniň öňünde duranda",
+        "b": "Ulag serişdesiniň tehniki näsazlygy sebäpli ýoluň ulag gatnawy böleginde duranda",
+        "c": "Görkezilen iki ýagdaýda-da"
+      },
+      "explanation": "Mejbury durmak — ulag serişdesiniň tehniki näsazlygy, daşalýan ýüküň döredýän howpy, sürüjiniň ýa-da ýolagçynyň ýagdaýy ýa-da ýolda päsgelçiligiň ýüze çykmagy sebäpli hereketi bes etmegidir. (Ýol hereketi düzgünleriniň 1.2-nji bendi)."
+    },
+    "abm-01-02": {
+      "question": "Toprak örtükli ýola öwrülmäge rugsat berilýärmi?",
+      "answers": {
+        "a": "Rugsat berilýär",
+        "b": "Diňe ulag serişdesiniň tehniki näsazlygy bar bolsa rugsat berilýär",
+        "c": "Gadagan"
+      },
+      "explanation": "Öňüňizde görünijiligi çäkli, kiçi radiusly öwrümde hereket ugruny görkezýän 1.11.2 «Howply öwrüm» duýduryş belgisi we 1.34.2 «Öwrümiň ugry» belgileri bar. Toprak örtükli ýola öwrülmegi gadagan edýän belgi ýok. Isleseňiz saga öwrülip bilersiňiz. (Ýol belgileri)."
+    },
+    "abm-01-03": {
+      "question": "Ýolagçyny mündürmek üçin görkezilen ýerde durup bilersiňizmi?",
+      "answers": {
+        "a": "Bolýar",
+        "b": "Taksi sürýän bolsaňyz bolýar",
+        "c": "Bolmaýar"
+      },
+      "explanation": "3.28 «Duralgada durmak gadagan» belgisi gysga wagtlyk durmagy gadagan etmeýär. Görkezilen ýerde durup bilersiňiz. (Ýol belgileri)."
+    },
+    "abm-01-04": {
+      "question": "Görkezilen belgileriň haýsysy moped sürüjileriniň hereketini gadagan edýär?",
+      "answers": {
+        "a": "Diňe А",
+        "b": "Diňe Б",
+        "c": "В we Г",
+        "d": "Ählisi"
+      },
+      "explanation": "Moped sürüjileriniň hereketi görkezilen belgileriň hemmesi bilen gadagan edilýär: А — 4.4.1 «Welosiped ýodasy»; Б — 5.14.1 «Ugurlary boýunça gatnaýan ulag serişdeleri üçin zolak»; В — 4.5.2 «Pyýadalar bilen welosipedleriň bilelikde hereket edýän ýodasy»; Г — 4.5.4 «Pyýadalar bilen welosipedleriň aýratyn hereket edýän ýodasy». 5.14.2 «Welosiped sürüjileri üçin zolak» belgisi mopedleriň hereketine rugsat berýär, ýöne ol soragda görkezilmedik. (Ýol belgileri, 24.7-nji bent)."
+    },
+    "abm-01-05": {
+      "question": "Çepe öwrülmekçi bolýarsyňyz. Ýeňil awtoulagyň geçmegine ýol bermek üçin nirede durmaly?",
+      "answers": {
+        "a": "Belginiň öňünde",
+        "b": "Çatrykdan öň ýol çyzygynyň ýanynda",
+        "c": "Çatrykda üzňe ýol çyzygynyň öňünde",
+        "d": "Sürüjiniň saýlan islendik ýerinde"
+      },
+      "explanation": "2.4 «Ýol beriň» belgisine laýyklykda sürüjiler kesişýän ýol boýunça hereket edýän ulaglara ýol bermeli. Üçburçluklardan ybarat 1.13 ýol çyzygy zerur bolanda durmaly ýeri görkezýär. Çepe öwrülende ýeňil awtoulagyň geçmegine ýol bermeli bolanyňyz üçin bu ýerde durmak zerur. (Ýol belgileri, kese ýol çyzyklary)."
+    },
+    "abm-01-06": {
+      "question": "Svetoforyň ýaşyl çyrasynyň ýanyp-sönmegi nämäni aňladýar?",
+      "answers": {
+        "a": "Svetoforyň näsazlygy barada duýdurýar",
+        "b": "Herekete rugsat berýär we ýakyn wagtda gadagan ediji çyranyň ýanjakdygyny habar berýär",
+        "c": "Hereketi dowam etdirmegi gadagan edýär"
+      },
+      "explanation": "Ýaşyl çyra adatça 3–4 sekunt ýanyp-sönýär. Bu sürüjä şertlere baglylykda öňünden karar bermäge mümkinçilik berýär: öňki tizlikde dowam etmek, tizligi biraz artdyrmak ýa-da durýança tizligi peseltmäge başlamak. (6.2-nji bent)."
+    },
+    "abm-01-07": {
+      "question": "Sürüji öwrüm görkezijileri bilen (ýa-da eli bilen) haçan signal bermäge borçly?",
+      "answers": {
+        "a": "Herekete başlamazdan ýa-da hereket zolagyny çalyşmazdan öň",
+        "b": "Öwrülmezden ýa-da yza öwrülmezden öň",
+        "c": "Durmazdan öň",
+        "d": "Görkezilen ähli ýagdaýlarda"
+      },
+      "explanation": "Herekete başlamazdan, hereket zolagyny çalyşmazdan, öwrülmezden (yza öwrülmezden) we durmazdan öň sürüji degişli ugurdaky öwrüm görkezijileri bilen signal bermeli. Görkezijiler ýok ýa-da näsaz bolsa, eli bilen signal bermeli. Manýowr hereket üçin howp ýa-da beýleki gatnaşyjylara päsgelçilik döretmeli däl. (8.1-nji bent)."
+    },
+    "abm-01-08": {
+      "question": "Saga öwrülende nähili hereket etmeli?",
+      "answers": {
+        "a": "Sag zolaga geçip, soňra öwrülmeli",
+        "b": "Ikinji zolak boýunça çatryga çenli hereket edip, soňra öwrülmeli",
+        "c": "Hereketleriň iki görnüşi hem mümkin"
+      },
+      "explanation": "Ýol çyzyklary iki zolakdan hem saga öwrülmäge rugsat berýär, şonuň üçin iki hereket hem mümkin. Çatrykda öwrülende saýlan hereket hataryňyzy saklaň. (1.18 kese ýol çyzygy, 8.5-nji bent)."
+    },
+    "abm-01-09": {
+      "question": "Haýsy ugur boýunça yza öwrülmäge rugsat berilýär?",
+      "answers": {
+        "a": "Diňe А boýunça",
+        "b": "Diňe Б boýunça",
+        "c": "Görkezilenleriň islendigi boýunça"
+      },
+      "explanation": "Ýollaryň ulag gatnawy bölekleriniň kesişýän ýerinden öz hereket tarapyňyza çykmaly, ýagny sag taraplaýyn hereket düzgünine laýyklykda garşylykly tarapa çykmaly däl. Б ugry boýunça hereket edeniňizde kesişýän ýolda garşylykly ugra çykýarsyňyz we çepden gelýän awtoulag bilen maňlaýlaýyn çaknyşmak howpy döreýär. А ugry boýunça yza öwrülmeli. (8.6-njy bent)."
+    },
+    "abm-01-10": {
+      "question": "Ilatly ýerden daşarda ýeňil awtoulag bilen çep zolakda haýsy tizlikde hereketi dowam etdirip bilersiňiz?",
+      "answers": {
+        "a": "50 km/sag-dan köp däl",
+        "b": "50 km/sag-dan az däl we 70 km/sag-dan köp däl",
+        "c": "50 km/sag-dan az däl we 90 km/sag-dan köp däl"
+      },
+      "explanation": "Çep zolagyň üstünde 4.6 «Iň pes tizligiň çäklendirmesi» belgisi we onuň haýsy zolaga degişlidigini görkezýän 8.14 «Hereket zolagy» goşmaça belgisi bar. Çep zolakda tizlik 50 km/sag-dan az bolmaly däl we ilatly ýerlerden daşarda ýeňil awtoulaglar üçin rugsat berilýän tizligi, ýagny 90 km/sag-y geçmeli däl. (Ýol belgileri, 10.3-nji bent)."
+    },
+    "abm-01-11": {
+      "question": "Ýeňil awtoulagyň sürüjisi ilatly ýerden daşarda görkezilen ugur boýunça ýük awtoulaglaryndan öňe geçip bilermi?",
+      "answers": {
+        "a": "Bolýar",
+        "b": "Ýük awtoulaglarynyň tizligi 30 km/sag-dan pes bolsa bolýar",
+        "c": "Bolmaýar"
+      },
+      "explanation": "Iki taraplaýyn hereketli, dört ýa-da has köp zolakly ýollarda garşylykly tarapa çykyp ozup geçmek gadagan. Şeýle ýagdaýda diňe öz hereket tarapyňda öňe geçip bolýar. Manýowr düzgünlerini berjaý edýän ýeňil awtoulag sürüjisi ýoluň bu böleginde ulag serişdelerinden dürli ugurlar, şol sanda görkezilen ugur boýunça öňe geçip biler. (9.2-nji bent)."
+    },
+    "abm-01-12": {
+      "question": "Haýsy ýagdaýda sürüjä awtoulagy görkezilen ýerde duralgada goýmaga rugsat berilýär?",
+      "answers": {
+        "a": "Diňe üznüksiz ýol çyzygyna çenli aralyk azyndan 3 m bolsa",
+        "b": "Diňe kesişýän ýoluň ulag gatnawy böleginiň gyrasyna çenli aralyk azyndan 5 m bolsa",
+        "c": "Görkezilen iki şert hem berjaý edilende"
+      },
+      "explanation": "Sürüji durmak we duralgada durmak düzgünlerini bozmaýar. Ýoluň ulag gatnawy böleginiň gyrasyna we üznüksiz ýol çyzygyna çenli aralyklar rugsat berilýän iň pes aralyklardan az däl. Pyýada geçelgesiniň aňyrsynda durmak we duralgada durmak hem rugsat berilýär. Dogry jogap — iki şert hem berjaý edilende. (12.4-nji bent)."
+    },
+    "abm-01-13": {
+      "question": "Saga öwrülende kime ýol bermeli?",
+      "answers": {
+        "a": "Diňe welosiped sürüjisine",
+        "b": "Diňe pyýadalara",
+        "c": "Pyýadalara we welosiped sürüjisine",
+        "d": "Hiç kime"
+      },
+      "explanation": "Saga ýa-da çepe öwrülende sürüji öwrülýän ýolunyň ulag gatnawy böleginden geçýän pyýadalara, şahsy hereket serişdelerini ulanýan adamlara we welosiped sürüjilerine ýol bermeli. Bu düzgün sazlanýan we sazlanmaýan çatryklarda hem ulanylýar. (13.1-nji bent)."
+    },
+    "abm-01-14": {
+      "question": "Çatrykdan göni geçmekçi bolýarsyňyz. Kime ýol bermeli?",
+      "answers": {
+        "a": "Iki tramwaýa-da",
+        "b": "Diňe А tramwaýyna",
+        "c": "Diňe Б tramwaýyna",
+        "d": "Hiç kime"
+      },
+      "explanation": "Çatryk deň ähmiýetli ýollaryň çatrygydyr. Deň şertlerde tramwaýlaryň relsde hereket etmeýän ulaglardan artykmaç hukugy bar. Tramwaýlar öz aralarynda sag tarapdaky ulaga ýol bermek düzgünini ulanýarlar. А tramwaýynyň sag tarapynda päsgelçilik bar. Şonuň üçin ilki Б tramwaýy, soňra А tramwaýy, iň soňunda siz geçýärsiňiz. (13.11-nji bent)."
+    },
+    "abm-01-15": {
+      "question": "Çepe öwrülende kime ýol bermäge borçly?",
+      "answers": {
+        "a": "Diňe awtobusa",
+        "b": "Diňe ýeňil awtoulaga",
+        "c": "Hiç kime"
+      },
+      "explanation": "Çatryk deň ähmiýetli bolmadyk ýollaryň çatrygydyr. Esasy ýol ugruny üýtgedýär. Esasy ýoldaky ulaglaryň artykmaç hukugy bar, olaryň sürüjileri öz aralarynda sag tarapdaky ulaga ýol bermek düzgünini ulanýarlar. Hiç kime ýol bermän ilki siz, soňra awtobus, iň soňunda ikinji derejeli ýoldaky ýeňil awtoulag geçýär. (Ýol belgileri, 13.9, 13.10, 13.11-nji bentler)."
+    },
+    "abm-01-16": {
+      "question": "Belgiden soň iň ýokary haýsy tizlikde hereketi dowam etdirip bolýar?",
+      "answers": {
+        "a": "60 km/sag",
+        "b": "50 km/sag",
+        "c": "30 km/sag",
+        "d": "20 km/sag"
+      },
+      "explanation": "Belgä görä girýän ýaşaýyş zolagyňyzda 20 km/sag-dan köp bolmadyk tizlikde hereket etmäge rugsat berilýär. (5.21 ýol belgisi, 10.2-nji bent)."
+    },
+    "abm-01-17": {
+      "question": "Motosiklde adam daşamak üçin sürüjide ulag serişdelerini dolandyrmak hukugyny berýän haýsy sürüjilik şahadatnamasy bolmaly?",
+      "answers": {
+        "a": "«A» topary ýa-da «A1» kiçi topary",
+        "b": "Islendik topar ýa-da kiçi topar boýunça azyndan 2 ýyl",
+        "c": "Diňe «A» topary ýa-da «A1» kiçi topary boýunça azyndan 2 ýyl"
+      },
+      "explanation": "Motosiklde adamlary daşamak üçin sürüjiniň «A» toparyndaky ýa-da «A1» kiçi toparyndaky ulag serişdelerini dolandyrmak hukugyny berýän sürüjilik şahadatnamasy azyndan 2 ýyl bäri bolmaly. (22.2(1)-nji bent)."
+    },
+    "abm-01-18": {
+      "question": "Haýsy näsazlykda ulag serişdesini ulanmaga rugsat berilýär?",
+      "answers": {
+        "a": "Ýangyç baklarynyň ýapyjy enjamlary işlemeýär",
+        "b": "Sürüjiniň oturgyjyny sazlaýan we berkidýän enjamlar işlemeýär",
+        "c": "Öňki aýna howa üfleýän enjam işlemeýär",
+        "d": "Aýnany galdyrýan enjam işlemeýär"
+      },
+      "explanation": "Jogaplarda görkezilen näsazlyklaryň arasynda aýnany galdyrýan enjamyň işlemezliginden başgalary «Näsazlyklaryň sanawynda» görkezilýär. Aýnany galdyrýan enjamyň işlemezligi bu sanawda ýok, şonuň üçin ol ulag serişdesiniň ulanylmagyny gadagan etmäge sebäp bolup bilmeýär. («Näsazlyklaryň sanawy», 8.3 we 9.2-nji bentler)."
+    },
+    "abm-01-19": {
+      "question": "Awtoulagyň sag tigirleri berkidilmedik çygly ýol gyrasyna çykanda näme etmek maslahat berilýär?",
+      "answers": {
+        "a": "Tormozlap, doly durmak",
+        "b": "Tormozlap, awtoulagy ýoluň ulag gatnawy bölegine emaý bilen gönükdirmek",
+        "c": "Tormozlamazdan awtoulagy ýoluň ulag gatnawy bölegine emaý bilen gönükdirmek"
+      },
+      "explanation": "Bu ýagdaý howply, sebäbi awtoulagy öwürmäge ýykgyn edýän güýç momenti döreýär. Tizligi üýtgetmän, awtoulagy ýoluň ulag gatnawy bölegine emaý bilen gaýtarmaga çalşyň."
+    },
+    "abm-01-20": {
+      "question": "Sürüjiniň täsirleniş wagty näme?",
+      "answers": {
+        "a": "Sürüjiniň howpy gören pursadyndan ulag serişdesiniň doly durmagyna çenli wagt",
+        "b": "Sürüjiniň howpy gören pursadyndan onuň öňüni almak üçin çäre görmäge başlamagyna çenli wagt",
+        "c": "Aýagy ýangyç beriş pedalynyň üstünden tormoz pedalyna geçirmek üçin zerur wagt"
+      },
+      "explanation": "Sürüjiniň täsirleniş wagty — sürüjiniň howpy gören pursadyndan onuň öňüni almak üçin çäre görmäge başlamagyna çenli wagtdyr. Ol üýtgäp bilýär we esasan sürüjiniň ýaşyna, şol pursatdaky ýagdaýyna bagly. Tizligi peseltmek bilen ýeterlik bolmadyk täsirlenişiň täsirini azaldyp bolýar. (Ulagy dolandyrmak tehnikasy)."
+    }
+  }
+}

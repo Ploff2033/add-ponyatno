@@ -40,6 +40,12 @@
       "dir": "ltr"
     },
     {
+      "code": "tk",
+      "nativeName": "Türkmençe",
+      "flag": "🇹🇲",
+      "dir": "ltr"
+    },
+    {
       "code": "en",
       "nativeName": "English",
       "flag": "🇬🇧",
