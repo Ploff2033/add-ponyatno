@@ -6,7 +6,7 @@ const I18n = (() => {
   let manifest;
 
   async function readJson(path) {
-    const response = await fetch(path);
+    const response = await fetch(path, {cache: "no-cache"});
     if (!response.ok) throw new Error(`Could not load ${path} (${response.status})`);
     return response.json();
   }
@@ -63,6 +63,18 @@ const I18n = (() => {
     await Promise.all([...new Set([manifest.defaultLocale, manifest.sourceLocale, manifest.demoLocale])].map(load));
   }
 
+  function preload() {
+    return Promise.allSettled(manifest.locales.map(item => load(item.code)));
+  }
+
+  function apply(code) {
+    document.documentElement.lang = code;
+    document.documentElement.dir = language(code).dir || 'ltr';
+    document.querySelectorAll('[data-i18n-content]').forEach(node => { node.content = t(code,node.dataset.i18nContent); });
+    document.querySelectorAll('[data-i18n-aria]').forEach(node => node.setAttribute('aria-label',t(code,node.dataset.i18nAria)));
+    document.querySelectorAll('[data-i18n]').forEach(node => { node.textContent = t(code,node.dataset.i18n); });
+  }
+
   function t(code, key, values = {}) {
     const template = resources.get(code)?.messages[key] || resources.get(manifest.defaultLocale)?.messages[key];
     if (typeof template !== 'string') throw new Error(`Missing localization key: ${key}`);
@@ -86,7 +98,7 @@ const I18n = (() => {
   }
 
   return {
-    init, resolve, canonicalTag, load, language, label, t, question, formatNumber,
+    init, resolve, canonicalTag, load, preload, apply, language, label, t, question, formatNumber,
     get languages() { return manifest.locales; },
     get defaultLocale() { return manifest.defaultLocale; },
     get sourceLocale() { return manifest.sourceLocale; },

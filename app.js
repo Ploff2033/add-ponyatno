@@ -86,6 +86,12 @@
   const source = savedAttribution.utm_source || savedAttribution.startapp || savedAttribution.tgWebAppStartParam ||
     (channel==='telegram'?'telegram':referrer && referrer.origin!==location.origin ? referrer.hostname : storage.get('source','direct'));
   storage.set('source',source);
+  if (safeAddress.hash==='#glossary') {
+    safeAddress.pathname='/glossary-'+locale+'.html';
+    safeAddress.hash='';
+    location.replace(safeAddress.href);
+    return;
+  }
   const analytics = Analytics.create({storage,uniqueId,context:attemptId=>({
     visitorId,ticketId:attemptId?TICKET.id:null,channel,attribution:savedAttribution,source,
     locale,interfaceLocale:locale,translationLocale:locale,detectedLocale,autoLocale,explicitInterfaceLocale:explicitLanguage,explicitTranslationLocale:explicitLanguage,explicitLanguage,testTraffic,segment:attemptId&&attempt?.id===attemptId?attempt.segment:visitorSegment
@@ -288,10 +294,8 @@
     demoToggle.querySelector('[data-i18n]').textContent=t(!hasTranslation()?'chooseLanguage':demoOpen?'hideTranslation':'showTranslation');
   }
   function updateLocale(){
-    document.documentElement.lang=locale;
-    document.documentElement.dir=I18n.language(locale).dir || 'ltr';
+    I18n.apply(locale);
     document.title=t('pageTitle');
-    document.querySelectorAll('[data-i18n-content]').forEach(node=>{node.content=t(node.dataset.i18nContent);});
     const alternate = Array.from(document.querySelectorAll('link[rel="alternate"][hreflang]')).find(link=>link.hreflang===locale);
     if (alternate) {
       document.querySelector('link[rel="canonical"]').href=alternate.href;
@@ -305,10 +309,12 @@
       address.searchParams.set('lang',locale);
     }
     if (address.href!==location.href) history.replaceState(history.state,'',address);
-    document.querySelectorAll('[data-i18n-aria]').forEach(node=>node.setAttribute('aria-label',t(node.dataset.i18nAria)));
     language.value=locale;
-    language.setAttribute('aria-label',t('language'));
-    document.querySelectorAll('[data-i18n]').forEach(node=>{node.textContent=t(node.dataset.i18n);});
+    document.querySelectorAll('[data-page-link="glossary"]').forEach(link=>{
+      const target=new URL('/glossary-'+locale+'.html',location.origin);
+      target.search=address.search;
+      link.href=target.href;
+    });
     const schema=document.getElementById('site-structured-data');
     if(schema&&alternate){
       const data=JSON.parse(schema.textContent);
@@ -533,23 +539,28 @@
     language.focus();
     if(typeof language.showPicker==='function'){try{language.showPicker();}catch{}}
   }
-  language.addEventListener('change',async()=>{
+  let requestedLanguage=locale;
+  async function selectLanguage(){
     const selected=language.value;
-    language.disabled=true;
+    if(selected===requestedLanguage) return;
+    requestedLanguage=selected;
     try {
       await I18n.load(selected);
     } catch(error) {
+      if(requestedLanguage!==selected) return;
       console.warn('Locale unavailable',error);
+      requestedLanguage=locale;
       language.value=locale;
       errorNotice.textContent=t('localeLoadError');errorNotice.hidden=false;
       return;
-    } finally {language.disabled=false;}
+    }
+    if(requestedLanguage!==selected || selected===locale) return;
     errorNotice.hidden=true;
     locale=selected;explicitLanguage=true;
     storage.set('languagePreference',locale);
-    record('language_select',{selectedLanguage:locale},currentScreen==='trainer'?attempt?.id:null);
     if(demoPending){demoOpen=hasTranslation();demoPending=false;}
     updateLocale();
+    try { record('language_select',{selectedLanguage:locale},currentScreen==='trainer'?attempt?.id:null); } catch {}
     if(currentScreen==='trainer'){
       if(!hasTranslation()){attempt.translationShown=false;attempt.explanationOriginalOpen=false;}
       if(languageHint&&hasTranslation()&&!attempt.resultShown){
@@ -561,7 +572,11 @@
         languageHint=null;feedbackHint=null;saveAttempt();renderTrainer();
       }
     }
-  });
+  }
+  language.addEventListener('input',selectLanguage);
+  language.addEventListener('change',selectLanguage);
+  language.addEventListener('focus',()=>void I18n.preload(),{once:true});
+  language.addEventListener('pointerdown',()=>void I18n.preload(),{once:true});
   demoToggle.addEventListener('click',()=>{
     if(!hasTranslation()){demoPending=true;focusTranslationLanguage();return;}
     demoOpen=!demoOpen;updateDemo();

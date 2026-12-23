@@ -9,8 +9,12 @@ const escapeMarkup = value => String(value).replace(/[&<>"']/g, char => ({
   '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
 }[char]));
 
-function localeUrl(origin, code) {
-  return new URL('/' + code + '.html', origin).href;
+function localePath(code, page='landing') {
+  return '/' + (page==='glossary' ? 'glossary-' : '') + code + '.html';
+}
+
+function localeUrl(origin, code, page) {
+  return new URL(localePath(code,page), origin).href;
 }
 
 function resolvePageLocale(url) {
@@ -20,8 +24,25 @@ function resolvePageLocale(url) {
   return languages.find(item => item.code === url.searchParams.get('lang'))?.code || manifest.defaultLocale;
 }
 
-function structuredData(origin, canonical, code, messages) {
+function resolveGlossaryLocale(url) {
+  const page = languages.find(item => url.pathname === localePath(item.code,'glossary'));
+  return page?.code || (url.pathname === '/glossary.html' ? manifest.defaultLocale : null);
+}
+
+function structuredData(origin, canonical, code, messages, page) {
   const websiteId = new URL('/#website', origin).href;
+  if (page==='glossary') {
+    return {
+      '@context':'https://schema.org',
+      '@type':'WebPage',
+      '@id':canonical,
+      url:canonical,
+      name:messages.glossaryTitle,
+      description:messages.glossaryIntro,
+      inLanguage:code,
+      isPartOf:{'@id':websiteId}
+    };
+  }
   const faqTopics = ['Languages', 'Practice', 'Ticket', 'Price', 'Exchange', 'Source'];
   return {
     '@context':'https://schema.org',
@@ -64,19 +85,19 @@ function structuredData(origin, canonical, code, messages) {
   };
 }
 
-function renderLanding(code, origin, {metricaId='', trainingMaxErrors=0} = {}, template = fs.readFileSync(path.join(root,'index.html'),'utf8')) {
+function renderPage(code, origin, {metricaId='', trainingMaxErrors=0, assetVersion=''} = {}, template, page) {
   const language = languages.find(item => item.code === code);
   if (!language) throw new Error('Unsupported page locale: ' + code);
   const {messages} = JSON.parse(fs.readFileSync(path.join(root,'locales',code+'.json'),'utf8'));
-  const canonical = localeUrl(origin, code);
+  const canonical = localeUrl(origin, code, page);
   const alternates = languages.map(item =>
-    `<link rel="alternate" hreflang="${escapeMarkup(item.code)}" href="${escapeMarkup(localeUrl(origin,item.code))}">`
+    `<link rel="alternate" hreflang="${escapeMarkup(item.code)}" href="${escapeMarkup(localeUrl(origin,item.code,page))}">`
   );
-  const data = JSON.stringify(structuredData(origin,canonical,code,messages)).replace(/</g,'\\u003c');
+  const data = JSON.stringify(structuredData(origin,canonical,code,messages,page)).replace(/</g,'\\u003c');
   const seoLinks = [
     `<link rel="canonical" href="${escapeMarkup(canonical)}">`,
     ...alternates,
-    `<link rel="alternate" hreflang="x-default" href="${escapeMarkup(localeUrl(origin,manifest.defaultLocale))}">`,
+    `<link rel="alternate" hreflang="x-default" href="${escapeMarkup(localeUrl(origin,manifest.defaultLocale,page))}">`,
     `<meta property="og:url" content="${escapeMarkup(canonical)}">`,
     `<meta name="pdd-metrica-id" content="${escapeMarkup(metricaId)}">`,
     `<meta name="pdd-training-max-errors" content="${escapeMarkup(trainingMaxErrors)}">`,
@@ -84,22 +105,37 @@ function renderLanding(code, origin, {metricaId='', trainingMaxErrors=0} = {}, t
   ].join('\n  ');
   const label = `${language.flag ? language.flag + ' ' : ''}${language.nativeName}`;
   const localeLinks = languages.map(item =>
-    `<a href="/${escapeMarkup(item.code)}.html" lang="${escapeMarkup(item.code)}" data-language-code="${escapeMarkup(item.code)}">${escapeMarkup(item.nativeName)}</a>`
+    `<a href="${escapeMarkup(localePath(item.code,page))}" lang="${escapeMarkup(item.code)}" data-language-code="${escapeMarkup(item.code)}">${escapeMarkup(item.nativeName)}</a>`
   ).join('\n              ');
   if (!template.includes('<!-- seo-links -->')) throw new Error('Missing HTML SEO configuration marker');
   return template
     .replace('<html lang="ru">', `<html lang="${escapeMarkup(code)}" dir="${escapeMarkup(language.dir)}">`)
-    .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeMarkup(messages.pageTitle)}</title>`)
+    .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeMarkup(page==='glossary'?messages.glossaryTitle:messages.pageTitle)}</title>`)
     .replace(/<meta\b[^>]*\sdata-i18n-content="([^"]+)"[^>]*>/g, (tag,key) =>
       tag.replace(/\scontent="[^"]*"/, () => ` content="${escapeMarkup(messages[key])}"`))
     .replace(/<[^>]+\sdata-i18n-aria="([^"]+)"[^>]*>/g, (tag,key) =>
       tag.replace(/\saria-label="[^"]*"/, () => ` aria-label="${escapeMarkup(messages[key])}"`))
     .replace(/(<([a-z][\w-]*)\b[^>]*\sdata-i18n="([^"]+)"[^>]*>)[^<]*(<\/\2>)/gi,
       (match,opening,element,key,closing) => opening + escapeMarkup(messages[key]) + closing)
+    .replace(/<a\b[^>]*data-page-link="(landing|glossary)"[^>]*>/g, (tag,target) =>
+      tag.replace(/href="[^"]*"/, href => {
+        const hash = href.match(/#[^"]*/)?.[0] || '';
+        return `href="${escapeMarkup(localePath(code,target)+hash)}"`;
+      }))
     .replace(/<option value="ru">[^<]*<\/option>/, () => `<option value="${escapeMarkup(code)}">${escapeMarkup(label)}</option>`)
     .replace(/(<nav class="faq-language-links"[^>]*>)[\s\S]*?(<\/nav>)/, (match,opening,closing) =>
       opening + '\n              ' + localeLinks + '\n            ' + closing)
+    .replace(/((?:src|href)="[a-z-]+\.(?:js|css))"/g, (match,opening) =>
+      assetVersion ? opening+'?v='+escapeMarkup(assetVersion)+'"' : match)
     .replace('<!-- seo-links -->', () => seoLinks);
+}
+
+function renderLanding(code, origin, options, template = fs.readFileSync(path.join(root,'index.html'),'utf8')) {
+  return renderPage(code,origin,options,template,'landing');
+}
+
+function renderGlossary(code, origin, options, template = fs.readFileSync(path.join(__dirname,'glossary.html'),'utf8')) {
+  return renderPage(code,origin,options,template,'glossary');
 }
 
 function renderRobots(origin) {
@@ -107,8 +143,10 @@ function renderRobots(origin) {
 }
 
 function renderSitemap(origin) {
-  const urls = languages.map(item=>`  <url><loc>${escapeMarkup(localeUrl(origin,item.code))}</loc></url>`).join('\n');
+  const urls = languages.flatMap(item=>['landing','glossary'].map(page=>
+    `  <url><loc>${escapeMarkup(localeUrl(origin,item.code,page))}</loc></url>`
+  )).join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
 
-module.exports={manifest,languages,resolvePageLocale,renderLanding,renderRobots,renderSitemap};
+module.exports={manifest,languages,resolvePageLocale,resolveGlossaryLocale,renderLanding,renderGlossary,renderRobots,renderSitemap};

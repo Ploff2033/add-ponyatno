@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const port = Number(process.env.PDD_PORT || 4173);
-const {resolvePageLocale,renderLanding,renderRobots,renderSitemap} = require('./scripts/site-renderer');
+const {resolvePageLocale,resolveGlossaryLocale,renderLanding,renderGlossary,renderRobots,renderSitemap} = require('./scripts/site-renderer');
 const metricaId = process.env.PDD_METRICA_ID || '';
 if (metricaId && !/^[1-9]\d{0,14}$/.test(metricaId)) throw new Error('Invalid PDD_METRICA_ID');
 const trainingMaxErrors = Number(process.env.PDD_TRAINING_MAX_ERRORS || 0);
@@ -32,7 +32,7 @@ function respond(request, response, type, content) {
 const files = {
   '/': 'index.html', '/index.html': 'index.html', '/styles.css': 'styles.css',
   '/tokens.css': 'tokens.css', '/icons.css': 'icons.css', '/locales.js': 'locales.js', '/questions.js': 'questions.js',
-  '/app.js': 'app.js', '/analytics.js': 'analytics.js', '/ui-kit.html': 'ui-kit.html', '/ui-kit.css': 'ui-kit.css', '/ui-kit.js': 'ui-kit.js'
+  '/app.js': 'app.js', '/glossary.js': 'glossary.js', '/analytics.js': 'analytics.js', '/ui-kit.html': 'ui-kit.html', '/ui-kit.css': 'ui-kit.css', '/ui-kit.js': 'ui-kit.js'
 };
 const types = {
   '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8',
@@ -135,6 +135,11 @@ const server = http.createServer((request,response)=>{
     return;
   }
   const readRequest = request.method === 'GET' || request.method === 'HEAD';
+  const glossaryLocale=readRequest?resolveGlossaryLocale(url):null;
+  if (glossaryLocale) {
+    respond(request,response,types['.html'],renderGlossary(glossaryLocale,siteOrigin(request),{metricaId,trainingMaxErrors}));
+    return;
+  }
   const pageLocale=readRequest?resolvePageLocale(url):null;
   if (pageLocale) {
     respond(request,response,types['.html'],renderLanding(pageLocale,siteOrigin(request),{metricaId,trainingMaxErrors}));

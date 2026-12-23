@@ -29,7 +29,7 @@
       <nav class="desktop-nav" aria-label="Навигация" data-i18n-aria="navigation">
         <a href="#how" data-i18n="navHow">Как работает</a>
         <a href="#audience" data-i18n="navAudience">Кому подойдёт</a>
-        <a href="#glossary" data-i18n="navGlossary">Словарь ПДД</a>
+        <a href="/glossary-ru.html" data-page-link="glossary" data-i18n="navGlossary">Словарь ПДД</a>
       </nav>
       <label class="language-picker"><select id="language" aria-label="Язык интерфейса" data-i18n-aria="language" disabled>
         <option value="ru">🇷🇺 Русский</option>
@@ -75,7 +75,7 @@
       </section>
 
       <section class="section how-section" id="how">
-        <div class="section-intro"><span class="section-label" data-i18n="navHow">Как работает</span><h2 data-i18n="howTitle">Как готовиться к экзамену ПДД</h2><p data-i18n="howDescription">Разбирайте формулировки в своём темпе и постепенно решайте больше вопросов самостоятельно.</p><a class="glossary-link" href="#glossary" data-i18n="navGlossary">Словарь ПДД</a></div>
+        <div class="section-intro"><span class="section-label" data-i18n="navHow">Как работает</span><h2 data-i18n="howTitle">Как готовиться к экзамену ПДД</h2><p data-i18n="howDescription">Разбирайте формулировки в своём темпе и постепенно решайте больше вопросов самостоятельно.</p><a class="glossary-link" id="glossary" href="/glossary-ru.html" data-page-link="glossary" data-i18n="navGlossary">Словарь ПДД</a></div>
         <div class="steps-grid">
           <article class="step"><span class="step-icon">01</span><h3 data-i18n="step1Title">Выберите язык</h3><p data-i18n="step1Text">Интерфейс и перевод будут на понятном вам языке.</p></article>
           <article class="step"><span class="step-icon">02</span><h3 data-i18n="step2Title">Решайте на русском</h3><p data-i18n="step2Text">Открывайте перевод вопроса и ответов только тогда, когда это нужно.</p></article>
@@ -127,106 +127,6 @@
               <a href="https://госавтоинспекция.рф/mens/avtovladeltsam/abm" data-i18n="faqOfficialSource">Раздел Госавтоинспекции</a>
             </div>
           </article>
-        </div>
-      </section>
-      <section class="section glossary-section" id="glossary" aria-labelledby="glossary-title">
-        <h2 id="glossary-title" data-i18n="glossaryTitle">Словарь терминов ПДД</h2>
-        <p data-i18n="glossaryIntro">Разберите русские слова из учебного билета. Простые пояснения помогут быстрее понимать вопросы и варианты ответов.</p>
-        <div class="glossary-grid">
-          <article class="glossary-item">
-            <h3 lang="ru">Уступить дорогу</h3>
-            <p class="glossary-translation" data-i18n="glossaryYieldTerm">Уступить дорогу</p>
-            <p data-i18n="glossaryYieldMeaning">Дать участнику движения, у которого есть преимущество, проехать или пройти, не вынуждая его менять скорость или направление.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«При повороте направо Вы должны уступить дорогу:»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Вынужденная остановка</h3>
-            <p class="glossary-translation" data-i18n="glossaryForcedStopTerm">Вынужденная остановка</p>
-            <p data-i18n="glossaryForcedStopMeaning">Прекращение движения из-за поломки, опасности от груза, состояния водителя или пассажира либо препятствия на дороге.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«В каком случае водитель совершит вынужденную остановку?»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Остановка</h3>
-            <p class="glossary-translation" data-i18n="glossaryStopTerm">Остановка</p>
-            <p data-i18n="glossaryStopMeaning">Намеренное прекращение движения до 5 минут или дольше, если это нужно для посадки, высадки, загрузки или разгрузки.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«Можно ли Вам остановиться в указанном месте для посадки пассажира?»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Стоянка</h3>
-            <p class="glossary-translation" data-i18n="glossaryParkingTerm">Стоянка</p>
-            <p data-i18n="glossaryParkingMeaning">Намеренное прекращение движения более чем на 5 минут по причинам, не связанным с посадкой, высадкой, загрузкой или разгрузкой.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«поставить автомобиль на стоянку»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Обгон и опережение</h3>
-            <p class="glossary-translation" data-i18n="glossaryPassingTerm">Обгон и опережение</p>
-            <p data-i18n="glossaryPassingMeaning">Опережение — движение быстрее попутного транспорта. Обгон — опережение с выездом на встречную полосу или сторону дороги и возвращением обратно.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«выполнить опережение грузовых автомобилей»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Перестроение</h3>
-            <p class="glossary-translation" data-i18n="glossaryLaneChangeTerm">Перестроение</p>
-            <p data-i18n="glossaryLaneChangeMeaning">Переход из занимаемой полосы или ряда в другой с сохранением направления движения.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«Перед началом движения или перестроением»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Разворот</h3>
-            <p class="glossary-translation" data-i18n="glossaryUTurnTerm">Разворот</p>
-            <p data-i18n="glossaryUTurnMeaning">Манёвр, при котором транспорт начинает двигаться в противоположном направлении.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«По какой траектории Вам разрешено выполнить разворот?»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Проезжая часть</h3>
-            <p class="glossary-translation" data-i18n="glossaryCarriagewayTerm">Проезжая часть</p>
-            <p data-i18n="glossaryCarriagewayMeaning">Часть дороги, предназначенная для движения безрельсовых транспортных средств.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«расстояние до края пересекаемой проезжей части»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Полоса движения</h3>
-            <p class="glossary-translation" data-i18n="glossaryLaneTerm">Полоса движения</p>
-            <p data-i18n="glossaryLaneMeaning">Продольная часть проезжей части, достаточно широкая для движения автомобилей в один ряд. Может быть без разметки.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«по левой полосе на легковом автомобиле»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Главная дорога</h3>
-            <p class="glossary-translation" data-i18n="glossaryMainRoadTerm">Главная дорога</p>
-            <p data-i18n="glossaryMainRoadMeaning">Дорога, имеющая приоритет относительно пересекаемой или примыкающей дороги по признакам, установленным ПДД.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«Главная дорога меняет направление.»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Перекрёсток</h3>
-            <p class="glossary-translation" data-i18n="glossaryIntersectionTerm">Перекрёсток</p>
-            <p data-i18n="glossaryIntersectionMeaning">Место, где дороги соединяются, пересекаются или разветвляются на одном уровне. Выезды с прилегающей территории сюда не относятся.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«Перед перекрестком у линии разметки»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Обочина</h3>
-            <p class="glossary-translation" data-i18n="glossaryShoulderTerm">Обочина</p>
-            <p data-i18n="glossaryShoulderMeaning">Часть дороги у края проезжей части, отличающаяся покрытием или отделённая разметкой.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«наезжают на неукреплённую влажную обочину»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Вне населённого пункта</h3>
-            <p class="glossary-translation" data-i18n="glossaryOutsideTerm">Вне населённого пункта</p>
-            <p data-i18n="glossaryOutsideMeaning">За пределами населённого пункта, границы которого обозначены соответствующими дорожными знаками.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«вне населённого пункта по левой полосе»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Не менее и не более</h3>
-            <p class="glossary-translation" data-i18n="glossaryLimitsTerm">Не менее и не более</p>
-            <p data-i18n="glossaryLimitsMeaning">Не менее — указанное число или больше. Не более — указанное число или меньше.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«Не менее 50 км/ч и не более 90 км/ч»</p></div>
-          </article>
-          <article class="glossary-item">
-            <h3 lang="ru">Время реакции водителя</h3>
-            <p class="glossary-translation" data-i18n="glossaryReactionTerm">Время реакции водителя</p>
-            <p data-i18n="glossaryReactionMeaning">Промежуток от обнаружения опасности до начала действий водителя по её предотвращению.</p>
-            <div class="glossary-example"><span data-i18n="glossaryExample">Пример из билета</span><p lang="ru">«Что понимается под временем реакции водителя?»</p></div>
-          </article>
-        </div>
-        <div class="glossary-source">
-          <p data-i18n="glossarySourceNote">Значения терминов основаны на Правилах дорожного движения РФ (п. 1.2) и учебном билете. Приведены в упрощённой форме.</p>
-          <a href="https://base.garant.ru/1305770/" data-i18n="glossarySource">Правила дорожного движения РФ</a>
         </div>
       </section>
       <section class="bottom-cta"><div><h2 data-i18n="bottomTitle">Попробуйте учебный билет ПДД</h2><p data-i18n="bottomText">20 учебных вопросов. В удобном темпе, прямо в браузере.</p></div><button class="button dark" data-action="start" disabled><span data-i18n="start">Попробовать решить билет</span><span class="arrow" aria-hidden="true"><span class="icon icon-arrow-top-right"></span></span></button></section>

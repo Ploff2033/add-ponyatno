@@ -62,7 +62,7 @@ ticket_complete содержит correct_count, error_count, translated_question
 
 ## SEO и GEO
 
-При деплое `scripts/build-static.js` создаёт восемь статических языковых страниц (`/ru.html`, `/uz.html`, `/tg.html`, `/ky.html`, `/kk.html`, `/tr.html`, `/tk.html`, `/en.html`), корневой HTML для автоматического определения языка, robots.txt и sitemap.xml. Языковые страницы доступны без JavaScript и имеют собственные title, description, canonical, hreflang, Open Graph и структурированные данные WebSite, WebApplication и FAQPage. Старые ссылки `/?lang=uz` продолжают открывать соответствующий язык в приложении. UTM сохраняются при выборе языка.
+При деплое `scripts/build-static.js` создаёт восемь статических языковых страниц (`/ru.html`, `/uz.html`, `/tg.html`, `/ky.html`, `/kk.html`, `/tr.html`, `/tk.html`, `/en.html`), восемь отдельных страниц словаря (`/glossary-ru.html`, `/glossary-uz.html` и т. д.), корневой HTML для автоматического определения языка, robots.txt и sitemap.xml. Словарь доступен на всех языках, его страницы входят в sitemap и учитываются как отдельные просмотры в Метрике. Языковые страницы доступны без JavaScript и имеют собственные title, description, canonical, hreflang, Open Graph и структурированные данные WebSite, WebApplication и FAQPage. Старые ссылки `/?lang=uz` продолжают открывать соответствующий язык в приложении. UTM сохраняются при выборе языка.
 
 В FAQ добавлены фактические ответы о языках, тренировке на русском, учебном формате, стоимости, первичном получении и замене прав, а также происхождении материалов со ссылками на выгрузку и официальный раздел Госавтоинспекции. UI-кит закрыт от индексации через noindex.
 

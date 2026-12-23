@@ -571,7 +571,7 @@ button:focus-visible,select:focus-visible,a:focus-visible {
   margin-bottom:var(--space-2);
 }
 
-.section h2,.bottom-cta h2 {
+.section h2,.glossary-section h1,.bottom-cta h2 {
   font-size:clamp(29px,3vw,40px);
   line-height:var(--leading-heading);
   letter-spacing:var(--tracking-normal);
@@ -687,7 +687,7 @@ button:focus-visible,select:focus-visible,a:focus-visible {
   overflow-wrap:break-word;
 }
 
-.faq-item h3,.glossary-item h3 {
+.faq-item h3,.glossary-item h2 {
   font-size:var(--text-md);
   line-height:var(--leading-heading);
   margin:0 0 var(--space-2);
@@ -718,7 +718,7 @@ button:focus-visible,select:focus-visible,a:focus-visible {
   gap:var(--space-3);
 }
 
-.glossary-item h3 {
+.glossary-item h2 {
   margin:0;
 }
 
@@ -763,8 +763,12 @@ html[lang="ru"] .glossary-translation {
 }
 
 .glossary-section {
-  padding-top:var(--space-6);
+  padding-top:var(--section-space);
   padding-bottom:var(--space-6);
+}
+
+.glossary-back {
+  margin-bottom:var(--space-4);
 }
 
 .glossary-source {
